@@ -1,0 +1,74 @@
+<!doctype html><html lang="en" class="blue circle"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Seller packing app for Amazon Fresh, by Jason Engelbart</title><meta name="description" content="Jason Engelbart designed a packing app for Amazon Fresh’s third-party sellers. Prime Now adopted it too."><meta name="author" content="Jason Engelbart"><link rel="canonical" href="https://www.engelbartdesign.com/fresh_seller_fulfillment.html"><link rel="icon" href="favicon.ico"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta property="og:url" content="https://www.engelbartdesign.com/fresh_seller_fulfillment.html"><meta property="og:image" content="https://www.engelbartdesign.com/img/portfolio/share.png"><meta name="twitter:card" content="summary_large_image"><meta property="og:type" content="article"><meta property="og:title" content="Seller packing app for Amazon Fresh, by Jason Engelbart"><meta property="og:description" content="Jason Engelbart designed a packing app for Amazon Fresh’s third-party sellers. Prime Now adopted it too."><meta property="og:site_name" content="Jason Engelbart">
+<link rel="stylesheet" href="css/portfolio/base.css"><style>
+.open .in{padding-block:clamp(36px,6vw,88px) clamp(36px,5vw,64px)}
+
+.open .lead{font-size:clamp(21px,2.2vw,30px);line-height:1.35;max-width:32em;margin-top:26px}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:clamp(36px,5vw,64px)}
+.facts dt{color:var(--gold);font-weight:700}.facts dd{line-height:1.4}
+.body{display:grid;grid-template-columns:230px minmax(0,1fr);gap:0 clamp(32px,7vw,110px);padding-top:clamp(40px,6vw,88px)}
+.toc{position:sticky;top:32px;align-self:start;font-size:15px;line-height:1.35}
+.toc p{font-weight:800;margin-bottom:8px}.toc a{display:block;padding:7px 0;color:var(--muted);text-decoration:none}.toc a:hover{color:var(--ink);text-decoration:underline}
+article{font:19px/1.65 var(--serif)}
+article section{padding-bottom:clamp(52px,6vw,88px);scroll-margin-top:24px}
+article h2{font:800 clamp(30px,3.2vw,44px)/1.08 var(--sans);max-width:18em;margin-bottom:22px}
+article h3{font:800 22px/1.2 var(--sans);margin:34px 0 10px}
+article section>p,article section>ul{max-width:36em}article p+p{margin-top:1em}
+article ul.b{list-style:disc;padding-left:1.2em;margin-top:1em}ul.b li{margin-bottom:.4em}
+.big{font:700 clamp(25px,2.7vw,36px)/1.22 var(--sans);letter-spacing:-.015em;margin:36px 0!important;max-width:22em!important}
+figure{margin-top:36px;font-family:var(--sans)}figcaption{margin-top:12px;color:var(--muted);max-width:44em}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:4px}.vs>div{padding:clamp(20px,3vw,36px)}
+.vs h4,.k h4{margin:0 0 20px;font-size:20px;line-height:1.2}
+.say i{display:block;height:auto;padding:12px 14px;margin-bottom:10px;background:#fff;font-style:normal;font-size:15px;line-height:1.4;width:86%}.say i.me{background:var(--ink);color:#fff;margin-left:auto;width:60%}
+.row{display:grid;grid-template-columns:1fr auto;gap:12px;background:#fff;padding:13px 14px;margin-bottom:6px;font-size:16px;line-height:1.3}.row b+span{color:var(--muted);font-size:15px}
+.row.no{background:none;outline:2px dashed var(--ink);outline-offset:-2px}.row.no span{color:var(--ink)}
+.k{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.k>div{padding:24px;font-size:16px;line-height:1.5}.k h4{margin-bottom:10px;font-size:22px}
+.steps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;font-size:15px;line-height:1.35}.steps li{padding:16px 14px;min-height:150px;background:var(--gold-soft)}.steps li:nth-child(n+4){background:var(--gold)}.steps b{display:block;font-size:19px;margin-bottom:8px}
+.sys{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;font-size:15px;line-height:1.35}.sys div{padding:18px;background:var(--sky);position:relative}.sys b{display:block;font-size:18px;margin-bottom:6px}
+.sys div:not(.sp):not(:nth-child(4))::after{content:"";position:absolute;right:-28px;top:50%;width:28px;height:4px;margin-top:-2px;background:var(--ink)}
+.sp{grid-column:2/5;background:var(--gold-soft)!important}.sp::before{content:"";position:absolute;right:calc((100% - 56px)/6 - 2px);top:-28px;height:28px;width:4px;background:var(--ink)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:4px}.two>div{padding:clamp(22px,3vw,34px);font-size:17px;line-height:1.45}.two h3{margin:0 0 14px}.two li{padding:9px 0;border-top:1px solid #20260f40}
+.next{background:var(--sky)}.next .in{padding-block:clamp(44px,6vw,88px)}.next a{font-size:clamp(28px,4vw,52px);font-weight:800;letter-spacing:-.02em;line-height:1.08;display:inline-block;margin-top:8px}
+.foot .wrap{padding-block:28px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+@media(max-width:1000px){.body{grid-template-columns:minmax(0,1fr)}.toc{display:none}}
+@media(max-width:760px){.facts{grid-template-columns:1fr 1fr}.vs,.two,.k,.sys{grid-template-columns:minmax(0,1fr)}article{font-size:18px}
+.steps{grid-template-columns:1fr}.steps li{min-height:0}
+.sys{gap:22px}.sys div:not(.sp):not(:nth-child(4))::after{right:auto;left:28px;top:100%;margin:0;width:4px;height:22px}.sp{grid-column:auto}.sp::before{right:auto;left:28px;top:-22px;height:22px}}
+</style><link rel="stylesheet" href="css/portfolio/themes.css"><link rel="stylesheet" href="css/portfolio/star.css"></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><div class="left"><a class="back" href="index.html#earlier"><span aria-hidden="true">←</span> All work</a><a class="name" href="index.html">Jason Engelbart</a></div><nav aria-label="Main"><a href="how-i-lead.html">Leadership</a><a href="index.html#contact">Contact</a></nav></div></header>
+<div class="dark open"><div class="wrap in pic phone"><div><p class="proj">Seller fulfillment app, Amazon Fresh</p>
+<h1>Designed a seller packing app that Prime Now adopted too</h1>
+<p class="role">Led UX for the iPhone app, 2014–15.</p></div><div class="peek"><img src="img/portfolio/fs-hero.webp" width="321" height="570" alt="Packing an order in the seller app"></div></div></div>
+<main id="main">
+<div class="glance"><dl class="wrap">
+<div><dt><a href="#situation">Situation</a></dt><dd>Outside sellers packed Amazon Fresh orders, and it was hard to know what went in the bag.</dd></div>
+<div><dt><a href="#task">Task</a></dt><dd>Get an accurate count of what was packed and what was missing.</dd></div>
+<div><dt><a href="#action">Action</a></dt><dd>Turned rough sketches into a working flow, then argued for simpler patterns than usual.</dd></div>
+<div><dt><a href="#result">Result</a></dt><dd>Launched and well received. Prime Now reused it as its own fulfillment app.</dd></div>
+</dl></div>
+<article class="wrap">
+<section id="situation"><p class="tag">Situation</p><div><h2>If an item is missing, someone has to know</h2>
+<p>Some Amazon Fresh orders were packed by outside sellers. An order could fill several bags, with cold items kept apart, and sometimes a product had run out.</p>
+<p>Without a reliable count, nobody could be sure what the customer was about to receive.</p>
+</div></section>
+<section id="task"><p class="tag">Task</p><div><h2>Make counting part of packing</h2>
+<p>Product managers had rough sketches and early requirements. I was asked for two or three days of design.</p>
+</div></section>
+<section id="action"><p class="tag">Action</p><div><h2>Three days turned into months</h2>
+<div class="turn"><h3>The requirements had gaps</h3><div class="ba"><div><b>What happened</b><p>The sketches covered the main idea, but not everything a packer would run into.</p></div><div><b>What I did</b><p>I built a clickable flow in Keynote. It showed how the requirements worked in practice, and what was missing from them. That work earned me a larger role in the project.</p></div></div></div>
+<div class="turn"><h3>Simple meant breaking from the usual patterns</h3><div class="ba"><div><b>What happened</b><p>The simplest way to do the job didn’t match Amazon’s established patterns.</p></div><div><b>What I did</b><p>I made the case for it through several rounds of feedback with partner teams until it was approved. Then I supported development with specifications, revisions and final artwork.</p></div></div></div>
+</div></section>
+<section id="result"><p class="tag">Result</p><div><h2>Built for Fresh, then picked up by Prime Now</h2>
+<p>Sellers received the app well. Then Prime Now, Amazon’s one-hour delivery business, adopted it for its own orders.</p>
+</div></section>
+<section id="learned"><p class="tag">What I learned</p><div><h2>A quick prototype can ask better questions than a document</h2>
+<p>I was asked for a few days of design. Once people could tap through the flow, they could see for themselves what was missing.</p>
+</div></section>
+</article>
+<section class="payoff" aria-labelledby="payoff"><div class="wrap"><h2 id="payoff">Scan it, pack it, check the count</h2><p>Every item is either packed or missing. If the numbers don’t match, the app says so before the order leaves.</p></div><div class="stage trio small"><img src="img/portfolio/fs-1.webp" width="322" height="570" loading="lazy" alt="A new order with buttons to scan a bag or a big item"><img src="img/portfolio/fs-2.webp" width="321" height="570" loading="lazy" alt="A cold bag with six packed items, and fourteen still to pack"><img src="img/portfolio/fs-3.webp" width="321" height="569" loading="lazy" alt="Final check, with an error saying three missing items were expected"></div><p class="wrap cap">From the clickable prototype. Pink circles mark where to tap.</p></section>
+</main>
+<section class="next"><div class="wrap in"><p>Next project: Staples weekly ad</p><a href="staples.html">Rebuilt Staples’ weekly ad for the web and beat its goals</a></div></section>
+<footer class="foot dark"><div class="wrap"><span>© 2026 Jason Engelbart</span><a href="https://www.linkedin.com/in/jasonengelbart/">Message me on LinkedIn</a></div></footer>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YYFV1M68LY"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-YYFV1M68LY')</script>
+</body></html>

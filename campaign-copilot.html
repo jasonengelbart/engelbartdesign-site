@@ -1,0 +1,111 @@
+<!doctype html><html lang="en" class="blue circle"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Campaign Copilot: an AI project rescued in three months, by Jason Engelbart</title><meta name="description" content="How Jason Engelbart, sole designer and developer, turned a struggling AI chat tool at Providence into a working product in three months."><meta name="author" content="Jason Engelbart"><link rel="canonical" href="https://www.engelbartdesign.com/campaign-copilot.html"><link rel="icon" href="favicon.ico"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta property="og:url" content="https://www.engelbartdesign.com/campaign-copilot.html"><meta property="og:image" content="https://www.engelbartdesign.com/img/portfolio/share.png"><meta name="twitter:card" content="summary_large_image"><meta property="og:type" content="article"><meta property="og:title" content="Campaign Copilot: an AI project rescued in three months, by Jason Engelbart"><meta property="og:description" content="How Jason Engelbart, sole designer and developer, turned a struggling AI chat tool at Providence into a working product in three months."><meta property="og:site_name" content="Jason Engelbart">
+<link rel="stylesheet" href="css/portfolio/base.css"><style>
+.open .in{padding-block:clamp(36px,6vw,88px) clamp(36px,5vw,64px)}
+
+.open .lead{font-size:clamp(21px,2.2vw,30px);line-height:1.35;max-width:32em;margin-top:26px}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:clamp(36px,5vw,64px)}
+.facts dt{color:var(--gold);font-weight:700}.facts dd{line-height:1.4}
+.body{display:grid;grid-template-columns:230px minmax(0,1fr);gap:0 clamp(32px,7vw,110px);padding-top:clamp(40px,6vw,88px)}
+.toc{position:sticky;top:32px;align-self:start;font-size:15px;line-height:1.35}
+.toc p{font-weight:800;margin-bottom:8px}.toc a{display:block;padding:7px 0;color:var(--muted);text-decoration:none}.toc a:hover{color:var(--ink);text-decoration:underline}
+article{font:19px/1.65 var(--serif)}
+article section{padding-bottom:clamp(52px,6vw,88px);scroll-margin-top:24px}
+article h2{font:800 clamp(30px,3.2vw,44px)/1.08 var(--sans);max-width:18em;margin-bottom:22px}
+article h3{font:800 22px/1.2 var(--sans);margin:34px 0 10px}
+article section>p,article section>ul{max-width:36em}article p+p{margin-top:1em}
+article ul.b{list-style:disc;padding-left:1.2em;margin-top:1em}ul.b li{margin-bottom:.4em}
+.big{font:700 clamp(25px,2.7vw,36px)/1.22 var(--sans);letter-spacing:-.015em;margin:36px 0!important;max-width:22em!important}
+figure{margin-top:36px;font-family:var(--sans)}figcaption{margin-top:12px;color:var(--muted);max-width:44em}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:4px}.vs>div{padding:clamp(20px,3vw,36px)}
+.vs h4,.k h4{margin:0 0 20px;font-size:20px;line-height:1.2}
+.say i{display:block;height:auto;padding:12px 14px;margin-bottom:10px;background:#fff;font-style:normal;font-size:15px;line-height:1.4;width:86%}.say i.me{background:var(--ink);color:#fff;margin-left:auto;width:60%}
+.row{display:grid;grid-template-columns:1fr auto;gap:12px;background:#fff;padding:13px 14px;margin-bottom:6px;font-size:16px;line-height:1.3}.row b+span{color:var(--muted);font-size:15px}
+.row.no{background:none;outline:2px dashed var(--ink);outline-offset:-2px}.row.no span{color:var(--ink)}
+.k{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.k>div{padding:24px;font-size:16px;line-height:1.5}.k h4{margin-bottom:10px;font-size:22px}
+.steps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;font-size:15px;line-height:1.35}.steps li{padding:16px 14px;min-height:150px;background:var(--gold-soft)}.steps li:nth-child(n+4){background:var(--gold)}.steps b{display:block;font-size:19px;margin-bottom:8px}
+.sys{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;font-size:15px;line-height:1.35}.sys div{padding:18px;background:var(--sky);position:relative}.sys b{display:block;font-size:18px;margin-bottom:6px}
+.sys div:not(.sp):not(:nth-child(4))::after{content:"";position:absolute;right:-28px;top:50%;width:28px;height:4px;margin-top:-2px;background:var(--ink)}
+.sp{grid-column:2/5;background:var(--gold-soft)!important}.sp::before{content:"";position:absolute;right:calc((100% - 56px)/6 - 2px);top:-28px;height:28px;width:4px;background:var(--ink)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:4px}.two>div{padding:clamp(22px,3vw,34px);font-size:17px;line-height:1.45}.two h3{margin:0 0 14px}.two li{padding:9px 0;border-top:1px solid #20260f40}
+.next{background:var(--sky)}.next .in{padding-block:clamp(44px,6vw,88px)}.next a{font-size:clamp(28px,4vw,52px);font-weight:800;letter-spacing:-.02em;line-height:1.08;display:inline-block;margin-top:8px}
+.foot .wrap{padding-block:28px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+@media(max-width:1000px){.body{grid-template-columns:minmax(0,1fr)}.toc{display:none}}
+@media(max-width:760px){.facts{grid-template-columns:1fr 1fr}.vs,.two,.k,.sys{grid-template-columns:minmax(0,1fr)}article{font-size:18px}
+.steps{grid-template-columns:1fr}.steps li{min-height:0}
+.sys{gap:22px}.sys div:not(.sp):not(:nth-child(4))::after{right:auto;left:28px;top:100%;margin:0;width:4px;height:22px}.sp{grid-column:auto}.sp::before{right:auto;left:28px;top:-22px;height:22px}}
+</style><link rel="stylesheet" href="css/portfolio/themes.css"><link rel="stylesheet" href="css/portfolio/star.css"></head><body><a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><div class="left"><a class="back" href="index.html#work"><span aria-hidden="true">←</span> All work</a><a class="name" href="index.html">Jason Engelbart</a></div><nav aria-label="Main"><a href="how-i-lead.html">Leadership</a><a href="index.html#contact">Contact</a></nav></div></header>
+<div class="dark open">
+<div class="wrap in pic wide"><div><p class="proj">Campaign Copilot, Providence</p>
+<h1>Rescued an AI project and took it to production in three months</h1>
+<p class="role">Sole designer and developer. October to December 2026.</p></div><div class="peek"><img src="img/portfolio/end-c1.webp" width="1595" height="1138" alt="The Campaign Copilot request form"></div></div></div>
+<main id="main">
+<div class="glance"><dl class="wrap">
+<div><dt><a href="#situation">Situation</a></dt><dd>Marketers entered every campaign twice. The team’s AI chat tool was seen as even more work.</dd></div>
+<div><dt><a href="#task">Task</a></dt><dd>Save the project. Make it easier than doing the job by hand.</dd></div>
+<div><dt><a href="#action">Action</a></dt><dd>Replaced the chat with a simple workspace. Pitched <a href="#relay">Relay</a>, a North Star for the full campaign lifecycle.</dd></div>
+<div><dt><a href="#result">Result</a></dt><dd>In production in three months. It helped win approval for a new AI department.</dd></div>
+</dl></div>
+<article class="wrap">
+<section id="situation"><p class="tag">Situation</p><div><h2>Marketers entered every campaign twice</h2>
+<p>At Providence, a campaign is planned and approved in PowerPoint. Then much of it had to be typed again into Adobe Workfront before any work could start. The two versions could disagree, and someone had to sort out which was right.</p>
+<p>The team’s first answer was an AI chat agent. It could read a deck and prepare the request, but marketers had to work through a conversation to find out what it had captured and what was missing. It was seen as more work than the job it was meant to replace.</p></div></section>
+
+<section id="task"><p class="tag">Task</p><div><h2>Save the project by making it easier than doing it by hand</h2>
+<p>I was brought in to turn it around. The bar was simple: faster, easier and more reliable than the manual process. And it had to fit how people already worked:</p>
+<ul class="b"><li>Planning stays in PowerPoint.</li><li>Requests still end up in Workfront.</li><li>Marketers make the final call, not the AI.</li></ul></div></section>
+
+<section id="action"><p class="tag">Action</p><div><h2>I rebuilt it, and it took several turns to get right</h2>
+<div class="turn"><h3>Chat was the wrong interface</h3><div class="ba"><div><b>What happened</b><p>The team’s agent could read a deck, but reading its replies was slower than scanning a page. New users weren’t sure what to do next.</p></div><div><b>What I changed</b><p>I kept the AI and put a guided form inside the chat, so people had a clear place to start and simple choices to make.</p></div></div></div>
+<figure><div class="pair"><div><div class="ph"><img src="img/portfolio/cc-chat.webp" width="856" height="680" loading="lazy" alt="The team’s chat agent. It replies to an uploaded deck with a long written summary and a list of campaign details."></div><p><b>Version 1: chat.</b> The team’s agent answers with a page of text.</p></div><div><div class="ph"><img src="img/portfolio/cc-form-in-chat.webp" width="800" height="635" loading="lazy" alt="A form inside the chat titled Create new campaign, with three choices: import a presentation, copy an existing campaign, or build a new one."></div><p><b>Version 2: a form in the chat.</b> My first redesign offers three clear ways to start.</p></div></div></figure>
+<div class="turn"><h3>A better chat was still a chat</h3><div class="ba"><div><b>What happened</b><p>The form helped people start, but the request still lived inside a conversation. There was no lasting place to see what was done and what was left.</p></div><div><b>What I changed</b><p>I made the page the product and the AI the helper. I built a working version in one day and used it to win support for the new direction.</p></div></div></div>
+<figure class="idea"><div><svg viewBox="0 0 640 500" role="img" aria-label="Items on a campaign slide connect to form fields. Three are filled with a slide reference; one is marked as missing.">
+<g transform="translate(0 74)"><rect x="34" y="-34" width="236" height="300" fill="var(--stack1)"/><rect x="17" y="-17" width="236" height="300" fill="var(--stack2)"/><rect width="236" height="300" fill="#fff"/>
+<rect x="22" y="24" width="150" height="20" fill="var(--ink)"/><rect x="22" y="62" width="192" height="42" fill="var(--gold)"/>
+<rect x="22" y="122" width="88" height="68" fill="var(--c2)"/><rect x="126" y="122" width="88" height="68" fill="var(--c3l)"/>
+<rect x="22" y="250" width="34" height="28" fill="var(--c3l)"/><rect x="66" y="226" width="34" height="52" fill="var(--c3)"/><rect x="110" y="238" width="34" height="40" fill="var(--c3l)"/><rect x="154" y="210" width="34" height="68" fill="var(--c3)"/></g>
+<g fill="none" stroke-width="5"><path d="M214 157C300 157 280 56 350 56" stroke="var(--gold)"/><path d="M214 230C300 230 280 180 350 180" stroke="var(--c2)"/><path d="M188 320C290 320 280 304 350 304" stroke="var(--c3)"/></g>
+<g font-family="Schibsted Grotesk,sans-serif"><g fill="#fff"><rect x="350" y="4" width="290" height="104"/><rect x="350" y="128" width="290" height="104"/><rect x="350" y="252" width="290" height="104"/></g>
+<rect x="352" y="378" width="286" height="102" fill="none" stroke="var(--ink)" stroke-width="3" stroke-dasharray="9 8"/>
+<g fill="var(--ink)" font-size="29" font-weight="800"><text x="372" y="50">Objective</text><text x="372" y="174">Markets</text><text x="372" y="298">Budget</text><text x="372" y="423" fill="var(--ink)">Launch date</text></g>
+<g fill="var(--muted)" font-size="24"><text x="372" y="84">Found on slide 2</text><text x="372" y="208">Found on slide 4</text><text x="372" y="332">Please check slide 7</text><text x="372" y="457" fill="var(--ink)">Not in the deck</text></g></g></svg></div>
+<figcaption class="note"><b>The idea behind version 3.</b> The AI reads the slides and fills in the form. Each answer shows where it came from, and anything missing is flagged. This is an illustration, not a product screen.</figcaption></figure>
+<figure class="wide shot"><div class="pan" tabindex="0" role="region" aria-label="Screen, scrolls sideways on small displays"><img src="img/portfolio/cc-workspace.webp" width="1607" height="624" loading="lazy" alt="Campaign Copilot page titled Complete only what is missing. Filled fields show the slide they came from and a confidence score. Missing fields are red. A sidebar lists nine sections and overall progress."></div><figcaption class="note"><span class="swipe">Swipe to see the whole screen. </span><b>Version 3: a workspace.</b> An early build. Each answer shows the slide it came from, and gaps are marked in red.</figcaption></figure>
+<div class="turn"><h3>The tool I was building in was deprecated</h3><div class="ba"><div><b>What happened</b><p>I started in October with Microsoft’s Vibe tool. In November, it was deprecated, with the project already under way.</p></div><div><b>What I changed</b><p>I moved everything to VS Code and learned a new way of working in the middle of the project.</p></div></div></div>
+<div class="turn"><h3>The first user test was a mixed result</h3><div class="ba"><div><b>What happened</b><p>In November, it pulled objectives, descriptions and KPIs from a real business case. But accuracy, source visibility and reliable submission all needed work. One person even tried to drag a file onto the page, which it didn’t support yet.</p></div><div><b>What I changed</b><p>I improved extraction, checking and submission, and made drag and drop work. I was building it myself in React and TypeScript with AI-assisted coding, so I could go from finding to fix without a handoff.</p></div></div></div>
+<div class="turn"><h3>Some blank fields weren’t a design problem</h3><div class="ba"><div><b>What happened</b><p>A blank field could mean the question was unclear, the person didn’t have the answer, or the decision wasn’t theirs to make.</p></div><div><b>What I changed</b><p>I designed a study for marketing leaders to tell the three apart. Better screens can fix an unclear question. They can’t fix a process that asks the wrong person.</p></div></div></div>
+<figure><div class="k"><div style="background:var(--sky)"><h4>Usability</h4>“I don’t understand what this is asking.”</div><div style="background:var(--gold-soft)"><h4>Knowledge</h4>“I understand, but I don’t have the answer.”</div><div style="background:var(--gold)"><h4>Responsibility</h4>“I understand, but Marketing should decide this.”</div></div><figcaption class="note">Quotes are paraphrased examples of each category, not participant statements.</figcaption></figure>
+<div class="turn"><h3>It worked for me and failed for someone else</h3><div class="ba"><div><b>What happened</b><p>Environment issues came up at nearly every turn. As the developer, I had access that other people didn’t, so the same application could run for me and break for them.</p></div><div><b>What I changed</b><p>I worked with the Power Platform team to sort out permissions and tested across environments. Getting it deployed and getting people in turned out to be two separate jobs. Without those issues, it would have shipped much sooner.</p></div></div></div>
+<div class="turn"><h3>Requests could arrive clean and still be wrong</h3><div class="ba"><div><b>What happened</b><p>Workfront could accept a request without an error even when the business information in it was wrong. Simple-looking fields had complicated rules behind them.</p></div><div><b>What I changed</b><p>I worked through the field rules with Marketing Operations and product, testing repeatedly to get the right information to the right place.</p></div></div></div>
+<figure><div class="sys"><div><b>Power Apps</b>Review and submit</div><div><b>Power Automate</b>Pass the request on</div><div><b>Workfront Fusion</b>Match it to Workfront’s fields</div><div><b>Workfront</b>Create the campaign request</div><div class="sp"><b>SharePoint</b>Keeps the original PowerPoint, linked from the Workfront request</div></div><figcaption class="note">Simplified view of how a request travels.</figcaption></figure>
+</div></section>
+
+<section id="relay"><p class="tag">The bigger picture</p><div><h2>I pitched Relay as the North Star</h2>
+<p>Testing raised a bigger question. People asked to copy past campaigns and generate business cases. Submitting a request was one moment in a much longer job, spread across tools that didn’t connect.</p>
+<p>I designed Relay, a vision for one workspace that follows a campaign from first research to final results. Campaign Copilot became its first working piece.</p>
+<figure><ol class="life"><li><b>Research and plan</b>Study the market and build the business case<span>Vision</span></li><li class="on"><b>Submit</b>Turn the plan into a work request<span>Campaign Copilot, in production</span></li><li><b>Create</b>Find approved brand assets<span>Vision</span></li><li><b>Schedule</b>See campaigns across markets<span>Vision</span></li><li><b>Learn</b>Bring results into the next campaign<span>Vision</span></li></ol><figcaption class="note">Relay follows the campaign, not the tools. It would connect systems such as Workfront, SharePoint and Power BI instead of replacing them.</figcaption></figure>
+<figure class="wide shot"><div class="pan" tabindex="0" role="region" aria-label="Screen, scrolls sideways on small displays"><img src="img/portfolio/relay-calendar.webp" width="1280" height="1079" loading="lazy" alt="Relay concept calendar. Eight campaigns on one timeline, with markers for changes and decisions, and a summary of what changed this week."></div><figcaption class="note"><span class="swipe">Swipe to see the whole screen. </span>Relay concept: every campaign on one timeline, with what changed and what needs a decision.</figcaption></figure>
+<div class="turn"><h3>The pushback made the plan better</h3><div class="ba"><div><b>What happened</b><p>Stakeholders saw the most value in research and in reusing past campaigns. The discussion also raised a fair concern: a custom platform has to be maintained, integrated and governed.</p></div><div><b>What I changed</b><p>I didn’t push for the whole platform at once. I recommended Relay as the long-term direction, built in small pieces chosen by business value. Campaign Copilot’s first release stayed focused, so copying campaigns and PowerPoint export had to wait.</p></div></div></div>
+</div></section>
+
+<section id="department"><p class="tag">Beyond the tool</p><div><h2>It helped make the case for a new AI department</h2>
+<p>My leadership saw something bigger in this work: an AI enablement and automation department. That moved my focus away from Campaign Copilot, while there was still a product to finish.</p>
+<p>I became an advocate for the idea, showing as many people as I could how the same work could help their part of the organization. I presented Campaign Copilot to leaders up to senior vice president, then at an organization-wide all-hands. Leadership made the pitch for the department, and it was approved.</p>
+</div></section>
+
+<section id="result"><p class="tag">Result</p><div><h2>In production, and proven end to end</h2>
+<p>Campaign Copilot went to production in December 2026. A production test created the Workfront request and stored the original deck with it. Marketing Operations is preparing a soft launch with a small group, so adoption and time saved aren’t measured yet.</p><p>The work also reached past the tool, and helped leadership win approval for an AI enablement and automation department. Relay remains a North Star concept, not a built or scheduled product.</p>
+<figure><div class="two"><div style="background:var(--gold)"><h3>What’s proven</h3><ul><li>A product direction refined through testing</li><li>Extraction from a real business case</li><li>A working path from deck to Workfront request</li><li>Deployment to production</li></ul></div><div style="background:var(--sky)"><h3>What still needs measuring</h3><ul><li>Time saved per campaign</li><li>Fewer manual corrections</li><li>Adoption across marketing</li><li>Reliability over time, and financial return</li></ul></div></div></figure></div></section>
+
+<section id="learned"><p class="tag">What I learned</p><div><h2>AI doesn’t have to be the interface</h2>
+<p>For structured, repeatable work, a familiar page can beat a conversation. The best version used AI, ordinary controls and automation, each where it helped most.</p>
+<p>Building it myself also made “no” a bigger part of the job. When adding features gets easy, choosing what not to build matters more.</p></div></section>
+</article>
+<section class="payoff" aria-labelledby="payoff"><div class="wrap"><h2 id="payoff">From a 40-slide deck to one missing field</h2><p>The AI fills in what it can and shows where each answer came from. The marketer checks it, adds what’s missing and submits.</p></div>
+<div class="stage solo"><img src="img/portfolio/end-c1.webp" width="1595" height="1138" loading="lazy" alt="Campaign Copilot with a campaign request 93% complete. Four slides show how many answers each one supplied. One field is missing, beside a Submit campaign button."></div><p class="wrap cap">Campaign Copilot, shown with a sample campaign name.</p></section>
+</main>
+<section class="next"><div class="wrap in"><p>Next project: Amazon Pharmacy national launch</p><a href="pharmacy.html">Launched Amazon Pharmacy nationwide in 21 months</a></div></section>
+<footer class="foot dark"><div class="wrap"><span>© 2026 Jason Engelbart</span><a href="https://www.linkedin.com/in/jasonengelbart/">Message me on LinkedIn</a></div></footer>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YYFV1M68LY"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-YYFV1M68LY')</script>
+</body></html>

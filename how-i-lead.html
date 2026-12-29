@@ -1,0 +1,79 @@
+<!doctype html><html lang="en" class="blue circle"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How Jason Engelbart leads product design teams</title><meta name="description" content="Design leadership at Amazon, Hy-Vee and Providence: how Jason Engelbart hires, organizes teams, changes the plan and stays hands-on."><meta name="author" content="Jason Engelbart"><link rel="canonical" href="https://www.engelbartdesign.com/how-i-lead.html"><link rel="icon" href="favicon.ico"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta property="og:url" content="https://www.engelbartdesign.com/how-i-lead.html"><meta property="og:image" content="https://www.engelbartdesign.com/img/portfolio/share.png"><meta name="twitter:card" content="summary_large_image"><meta property="og:type" content="article"><meta property="og:title" content="How Jason Engelbart leads product design teams"><meta property="og:description" content="Design leadership at Amazon, Hy-Vee and Providence: how Jason Engelbart hires, organizes teams, changes the plan and stays hands-on."><meta property="og:site_name" content="Jason Engelbart">
+<link rel="stylesheet" href="css/portfolio/base.css"><style>
+.open .in{padding-block:clamp(36px,6vw,88px) clamp(36px,5vw,64px)}
+
+.open .lead{font-size:clamp(21px,2.2vw,30px);line-height:1.35;max-width:32em;margin-top:26px}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:clamp(36px,5vw,64px)}
+.facts dt{color:var(--gold);font-weight:700}.facts dd{line-height:1.4}
+.body{display:grid;grid-template-columns:230px minmax(0,1fr);gap:0 clamp(32px,7vw,110px);padding-top:clamp(40px,6vw,88px)}
+.toc{position:sticky;top:32px;align-self:start;font-size:15px;line-height:1.35}
+.toc p{font-weight:800;margin-bottom:8px}.toc a{display:block;padding:7px 0;color:var(--muted);text-decoration:none}.toc a:hover{color:var(--ink);text-decoration:underline}
+article{font:19px/1.65 var(--serif)}
+article section{padding-bottom:clamp(52px,6vw,88px);scroll-margin-top:24px}
+article h2{font:800 clamp(30px,3.2vw,44px)/1.08 var(--sans);max-width:18em;margin-bottom:22px}
+article h3{font:800 22px/1.2 var(--sans);margin:34px 0 10px}
+article section>p,article section>ul{max-width:36em}article p+p{margin-top:1em}
+article ul.b{list-style:disc;padding-left:1.2em;margin-top:1em}ul.b li{margin-bottom:.4em}
+.big{font:700 clamp(25px,2.7vw,36px)/1.22 var(--sans);letter-spacing:-.015em;margin:36px 0!important;max-width:22em!important}
+figure{margin-top:36px;font-family:var(--sans)}figcaption{margin-top:12px;color:var(--muted);max-width:44em}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:4px}.vs>div{padding:clamp(20px,3vw,36px)}
+.vs h4,.k h4{margin:0 0 20px;font-size:20px;line-height:1.2}
+.say i{display:block;height:auto;padding:12px 14px;margin-bottom:10px;background:#fff;font-style:normal;font-size:15px;line-height:1.4;width:86%}.say i.me{background:var(--ink);color:#fff;margin-left:auto;width:60%}
+.row{display:grid;grid-template-columns:1fr auto;gap:12px;background:#fff;padding:13px 14px;margin-bottom:6px;font-size:16px;line-height:1.3}.row b+span{color:var(--muted);font-size:15px}
+.row.no{background:none;outline:2px dashed var(--ink);outline-offset:-2px}.row.no span{color:var(--ink)}
+.k{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.k>div{padding:24px;font-size:16px;line-height:1.5}.k h4{margin-bottom:10px;font-size:22px}
+.steps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;font-size:15px;line-height:1.35}.steps li{padding:16px 14px;min-height:150px;background:var(--gold-soft)}.steps li:nth-child(n+4){background:var(--gold)}.steps b{display:block;font-size:19px;margin-bottom:8px}
+.sys{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;font-size:15px;line-height:1.35}.sys div{padding:18px;background:var(--sky);position:relative}.sys b{display:block;font-size:18px;margin-bottom:6px}
+.sys div:not(.sp):not(:nth-child(4))::after{content:"";position:absolute;right:-28px;top:50%;width:28px;height:4px;margin-top:-2px;background:var(--ink)}
+.sp{grid-column:2/5;background:var(--gold-soft)!important}.sp::before{content:"";position:absolute;right:calc((100% - 56px)/6 - 2px);top:-28px;height:28px;width:4px;background:var(--ink)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:4px}.two>div{padding:clamp(22px,3vw,34px);font-size:17px;line-height:1.45}.two h3{margin:0 0 14px}.two li{padding:9px 0;border-top:1px solid #20260f40}
+.next{background:var(--sky)}.next .in{padding-block:clamp(44px,6vw,88px)}.next a{font-size:clamp(28px,4vw,52px);font-weight:800;letter-spacing:-.02em;line-height:1.08;display:inline-block;margin-top:8px}
+.foot .wrap{padding-block:28px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+@media(max-width:1000px){.body{grid-template-columns:minmax(0,1fr)}.toc{display:none}}
+@media(max-width:760px){.facts{grid-template-columns:1fr 1fr}.vs,.two,.k,.sys{grid-template-columns:minmax(0,1fr)}article{font-size:18px}
+.steps{grid-template-columns:1fr}.steps li{min-height:0}
+.sys{gap:22px}.sys div:not(.sp):not(:nth-child(4))::after{right:auto;left:28px;top:100%;margin:0;width:4px;height:22px}.sp{grid-column:auto}.sp::before{right:auto;left:28px;top:-22px;height:22px}}
+</style><link rel="stylesheet" href="css/portfolio/themes.css"><link rel="stylesheet" href="css/portfolio/star.css"></head><body><a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><div class="left"><a class="back" href="index.html#about"><span aria-hidden="true">←</span> Home</a><a class="name" href="index.html">Jason Engelbart</a></div><nav aria-label="Main"><a href="index.html#work">Work</a><a href="index.html#contact">Contact</a></nav></div></header>
+<div class="dark open">
+<div class="wrap in"><p class="proj">How I lead</p>
+<h1>I build strong teams and win support for the better plan</h1>
+<p class="role">Design leadership at Amazon, Hy-Vee and Providence.</p></div></div>
+<main id="main">
+<div class="glance three"><dl class="wrap">
+<div><dt>Amazon Pharmacy</dt><dd>Managed a team of ten, most of them senior. Hired six people and restructured the team.</dd></div>
+<div><dt>Hy-Vee</dt><dd>The only principal designer, and player-coach to 15 designers and researchers.</dd></div>
+<div><dt>Providence</dt><dd>Led four designers, including a principal, while still designing and building products myself.</dd></div>
+</dl></div>
+<article class="wrap">
+<section id="plan"><p class="tag">Changing the plan</p><div><h2>I bring a better option, not just an objection</h2>
+<div class="turn"><h3>Hy-Vee: one store instead of three</h3><div class="ba"><div><b>What happened</b><p>Executives wanted to sell nationally through three separate online stores, each with its own cart and checkout. I had three days to come back with a plan.</p></div><div><b>What I did</b><p>I mapped the whole shopping experience to show how that would confuse customers. Then I pitched one store, with national shipping built in. Executives approved it, and the separate stores became a first step toward it. <a href="ship-to-home.html">See the Ship to Home story</a></p></div></div></div>
+<div class="turn"><h3>Amazon Fresh: the right idea needed the right owner</h3><div class="ba"><div><b>What happened</b><p>Fresh was hard to find inside Amazon. I led design sessions that produced a new idea: a homepage made of cards, which would help Fresh and every other Amazon business. But we had a lot of infrastructure to stand up and no bandwidth to build it, so my leadership asked me to pitch a different design.</p></div><div><b>What I did</b><p>Fresh was the wrong team to build it, but customers still needed it. The core Amazon team was the right owner, so I pitched it to them separately. They put a team on it, and cards are still a guiding idea for the homepage today.</p></div></div></div>
+<div class="turn"><h3>Amazon Pharmacy: showing what would go wrong</h3><div class="ba"><div><b>What happened</b><p>Leadership wanted customers to check out before we had their prescription.</p></div><div><b>What I did</b><p>I showed that 80% of customers would run into problems, and offered a simpler first version. Senior leadership agreed. <a href="pharmacy.html#action">See how it changed the launch</a></p></div></div></div>
+</div></section>
+
+<section id="hiring"><p class="tag">Building the team</p><div><h2>I hired six people and organized the team around their strengths</h2>
+<p>I took over the UX team when my manager went on leave. I worked with recruiting to change how we reviewed candidates, so we could focus on the right people sooner. We made more offers, and more people said yes.</p>
+<p>I hired three senior designers, two designers and a senior producer. Two of them transferred from other parts of Amazon.</p>
+<div class="turn"><h3>The structure wasn’t working</h3><div class="ba"><div><b>What happened</b><p>I learned it in one-on-ones. One senior designer had great experience in operations but wasn’t getting work that used it.</p></div><div><b>What I did</b><p>I reorganized the team into four areas. I paired that designer with a teammate on customer care and internal tools, and gave PillPack to the designer who already knew it best.</p></div></div></div>
+<figure><ul class="org"><li class="on"><b>Customer experience</b>Everything customers see and use in Amazon Pharmacy</li><li><b>Customer care and internal tools</b>What staff use to help customers</li><li><b>PillPack</b>The pharmacy Amazon acquired</li><li><b>Project management</b>Keeping design work on schedule</li></ul><figcaption class="note">The structure I set up at Amazon Pharmacy. Principals in writing and research worked alongside the team, but didn’t report to me.</figcaption></figure></div></section>
+
+<section id="running"><p class="tag">Running the team</p><div><h2>I give people real ownership and a clear way to work</h2>
+<p>At Hy-Vee, once the new plan was approved, I gave each person an area that suited their strengths and handed over my early concepts. Then I worked with each product team to get the designs built.</p>
+<p>At Amazon Pharmacy, I moved the UX team to Agile. I wrote down how it would work, got the wider team on board, then hired a senior producer to run it.</p>
+<div class="turn"><h3>When things got hard</h3><div class="ba"><div><b>What happened</b><p>Rising inflation hit Hy-Vee soon after development began. The team was cut back, and the work stopped.</p></div><div><b>What I did</b><p>I kept the plan moving with the teammates I could hold on to, then helped hire two more people when things settled. The first release launched in 2023, just after I left.</p></div></div></div>
+</div></section>
+
+<section id="speaking"><p class="tag">Speaking</p><div><h2>I can explain AI to people who don’t build it</h2>
+<p>In 2025, Tiger Woods’s foundation brought K–12 schools together in California to see where healthcare technology is heading. I was one of a few people from Providence asked to present, and I joined remotely. I showed how patients use our app and <a href="grace.html">Grace, our AI assistant</a>, and how an AI should know when to step aside.</p>
+<p><a href="ai-leadership.html">See how I lead with AI</a></p></div></section>
+
+<section id="hands-on"><p class="tag">Staying hands-on</p><div><h2>I haven’t stopped doing the work</h2>
+<p>I managed the Amazon Pharmacy team while carrying my own design projects. At Providence, I designed and built Campaign Copilot myself, and took it to production in three months.</p>
+<p>It helps me give useful feedback, set realistic plans and know when something is harder than it looks.</p></div></section>
+</article></main>
+<section class="next"><div class="wrap in"><p>See the work</p><a href="campaign-copilot.html">Rescued an AI project and took it to production in three months</a></div></section>
+<footer class="foot dark"><div class="wrap"><span>© 2026 Jason Engelbart</span><a href="https://www.linkedin.com/in/jasonengelbart/">Message me on LinkedIn</a></div></footer>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YYFV1M68LY"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-YYFV1M68LY')</script>
+</body></html>

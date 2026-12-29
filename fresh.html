@@ -1,0 +1,84 @@
+<!doctype html><html lang="en" class="blue circle"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bringing Amazon Fresh to Amazon.com, by Jason Engelbart</title><meta name="description" content="Jason Engelbart was lead designer for bringing Amazon Fresh onto Amazon.com, in the US and abroad. Sign-ups tripled."><meta name="author" content="Jason Engelbart"><link rel="canonical" href="https://www.engelbartdesign.com/fresh.html"><link rel="icon" href="favicon.ico"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta property="og:url" content="https://www.engelbartdesign.com/fresh.html"><meta property="og:image" content="https://www.engelbartdesign.com/img/portfolio/share.png"><meta name="twitter:card" content="summary_large_image"><meta property="og:type" content="article"><meta property="og:title" content="Bringing Amazon Fresh to Amazon.com, by Jason Engelbart"><meta property="og:description" content="Jason Engelbart was lead designer for bringing Amazon Fresh onto Amazon.com, in the US and abroad. Sign-ups tripled."><meta property="og:site_name" content="Jason Engelbart">
+<link rel="stylesheet" href="css/portfolio/base.css"><style>
+.open .in{padding-block:clamp(36px,6vw,88px) clamp(36px,5vw,64px)}
+
+.open .lead{font-size:clamp(21px,2.2vw,30px);line-height:1.35;max-width:32em;margin-top:26px}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:clamp(36px,5vw,64px)}
+.facts dt{color:var(--gold);font-weight:700}.facts dd{line-height:1.4}
+.body{display:grid;grid-template-columns:230px minmax(0,1fr);gap:0 clamp(32px,7vw,110px);padding-top:clamp(40px,6vw,88px)}
+.toc{position:sticky;top:32px;align-self:start;font-size:15px;line-height:1.35}
+.toc p{font-weight:800;margin-bottom:8px}.toc a{display:block;padding:7px 0;color:var(--muted);text-decoration:none}.toc a:hover{color:var(--ink);text-decoration:underline}
+article{font:19px/1.65 var(--serif)}
+article section{padding-bottom:clamp(52px,6vw,88px);scroll-margin-top:24px}
+article h2{font:800 clamp(30px,3.2vw,44px)/1.08 var(--sans);max-width:18em;margin-bottom:22px}
+article h3{font:800 22px/1.2 var(--sans);margin:34px 0 10px}
+article section>p,article section>ul{max-width:36em}article p+p{margin-top:1em}
+article ul.b{list-style:disc;padding-left:1.2em;margin-top:1em}ul.b li{margin-bottom:.4em}
+.big{font:700 clamp(25px,2.7vw,36px)/1.22 var(--sans);letter-spacing:-.015em;margin:36px 0!important;max-width:22em!important}
+figure{margin-top:36px;font-family:var(--sans)}figcaption{margin-top:12px;color:var(--muted);max-width:44em}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:4px}.vs>div{padding:clamp(20px,3vw,36px)}
+.vs h4,.k h4{margin:0 0 20px;font-size:20px;line-height:1.2}
+.say i{display:block;height:auto;padding:12px 14px;margin-bottom:10px;background:#fff;font-style:normal;font-size:15px;line-height:1.4;width:86%}.say i.me{background:var(--ink);color:#fff;margin-left:auto;width:60%}
+.row{display:grid;grid-template-columns:1fr auto;gap:12px;background:#fff;padding:13px 14px;margin-bottom:6px;font-size:16px;line-height:1.3}.row b+span{color:var(--muted);font-size:15px}
+.row.no{background:none;outline:2px dashed var(--ink);outline-offset:-2px}.row.no span{color:var(--ink)}
+.k{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.k>div{padding:24px;font-size:16px;line-height:1.5}.k h4{margin-bottom:10px;font-size:22px}
+.steps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;font-size:15px;line-height:1.35}.steps li{padding:16px 14px;min-height:150px;background:var(--gold-soft)}.steps li:nth-child(n+4){background:var(--gold)}.steps b{display:block;font-size:19px;margin-bottom:8px}
+.sys{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;font-size:15px;line-height:1.35}.sys div{padding:18px;background:var(--sky);position:relative}.sys b{display:block;font-size:18px;margin-bottom:6px}
+.sys div:not(.sp):not(:nth-child(4))::after{content:"";position:absolute;right:-28px;top:50%;width:28px;height:4px;margin-top:-2px;background:var(--ink)}
+.sp{grid-column:2/5;background:var(--gold-soft)!important}.sp::before{content:"";position:absolute;right:calc((100% - 56px)/6 - 2px);top:-28px;height:28px;width:4px;background:var(--ink)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:4px}.two>div{padding:clamp(22px,3vw,34px);font-size:17px;line-height:1.45}.two h3{margin:0 0 14px}.two li{padding:9px 0;border-top:1px solid #20260f40}
+.next{background:var(--sky)}.next .in{padding-block:clamp(44px,6vw,88px)}.next a{font-size:clamp(28px,4vw,52px);font-weight:800;letter-spacing:-.02em;line-height:1.08;display:inline-block;margin-top:8px}
+.foot .wrap{padding-block:28px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+@media(max-width:1000px){.body{grid-template-columns:minmax(0,1fr)}.toc{display:none}}
+@media(max-width:760px){.facts{grid-template-columns:1fr 1fr}.vs,.two,.k,.sys{grid-template-columns:minmax(0,1fr)}article{font-size:18px}
+.steps{grid-template-columns:1fr}.steps li{min-height:0}
+.sys{gap:22px}.sys div:not(.sp):not(:nth-child(4))::after{right:auto;left:28px;top:100%;margin:0;width:4px;height:22px}.sp{grid-column:auto}.sp::before{right:auto;left:28px;top:-22px;height:22px}}
+</style><link rel="stylesheet" href="css/portfolio/themes.css"><link rel="stylesheet" href="css/portfolio/star.css"></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><div class="left"><a class="back" href="index.html#earlier"><span aria-hidden="true">←</span> All work</a><a class="name" href="index.html">Jason Engelbart</a></div><nav aria-label="Main"><a href="how-i-lead.html">Leadership</a><a href="index.html#contact">Contact</a></nav></div></header>
+<div class="dark open"><div class="wrap in pic wide"><div><p class="proj">Amazon Fresh on Amazon.com</p>
+<h1>Tripled Amazon Fresh sign-ups by bringing it to Amazon.com</h1>
+<p class="role">Lead designer, 2014–17.</p></div><div class="peek"><img src="img/portfolio/af-join-d.webp" width="1562" height="1077" alt="The Amazon Fresh sign-up page on Amazon.com"></div></div></div>
+<main id="main">
+<div class="glance"><dl class="wrap">
+<div><dt><a href="#situation">Situation</a></dt><dd>After seven years, Amazon Fresh was still a separate website in a few cities.</dd></div>
+<div><dt><a href="#task">Task</a></dt><dd>Move it into Amazon.com and take it to major cities, without losing sign-ups.</dd></div>
+<div><dt><a href="#action">Action</a></dt><dd>Led design for joining, navigation and being found, and won approval across Amazon.</dd></div>
+<div><dt><a href="#result">Result</a></dt><dd>The goal was to hold sign-up rates steady. They tripled.</dd></div>
+</dl></div>
+<article class="wrap">
+<section id="situation"><p class="tag">Situation</p><div><h2>A grocery store most Amazon customers never saw</h2>
+<p>Amazon Fresh started in Seattle in 2007. When I joined in 2014, it still had its own website and served only a few cities.</p>
+<p>Amazon.com had the customers. But it wasn’t built for a store with its own membership, its own cart and food that had to arrive at a set time.</p>
+</div></section>
+<section id="task"><p class="tag">Task</p><div><h2>Fit a whole store inside another one</h2>
+<p>I was the lead designer for bringing Fresh onto Amazon.com, in the US and abroad. Our target for sign-ups was modest: don’t let the move make them worse.</p>
+<p>Almost everything we needed to change belonged to another team. So the job was part design and part roadshow, winning over Amazon’s core teams and their senior leaders one review at a time.</p>
+</div></section>
+<section id="action"><p class="tag">Action</p><div><h2>Help people join, find their way and notice Fresh at all</h2>
+<div class="turn"><h3>Joining wasn’t simple</h3><div class="ba"><div><b>What happened</b><p>Fresh only delivered to some zip codes and needed a membership. The rules were different on the website, on Android and in the iPhone app, where customers couldn’t sign up at all.</p></div><div><b>What I did</b><p>I mapped every way in, on every device, and designed one clear path: check your zip code, see what you get, start a free trial. I took it through several rounds of leadership review and into development.</p></div></div></div>
+<figure class="pair "><div><div class="ph"><img src="img/portfolio/af-zip.webp" width="1611" height="1113" loading="lazy" alt="Welcome to AmazonFresh, with a zip code field confirming that Fresh is available"></div><p><b>First, can we deliver to you?</b></p></div><div><div class="ph"><img src="img/portfolio/af-join-d.webp" width="1562" height="1077" loading="lazy" alt="Sign-up page offering a 30-day free trial"></div><p><b>Then, one clear offer.</b></p></div></figure>
+<div class="turn"><h3>It had to feel like Amazon, but not the same store</h3><div class="ba"><div><b>What happened</b><p>Fresh had its own cart, address and delivery times. Customers needed to know when they were in Fresh and when they weren’t.</p></div><div><b>What I did</b><p>I designed a green bar with its own menu that sits under Amazon’s. It also shows where your order stands, from choosing a time to when it’s locked. Navigation belonged to a core team, so I made the case to their leaders too.</p></div></div></div>
+<figure><div class="ph"><img src="img/portfolio/af-nav.webp" width="2233" height="414" loading="lazy" alt="The Fresh menu under a green bar, with pictures for fruits, vegetables, meat, bakery and more"></div><figcaption class="note">The green bar and menu. It became a new Amazon pattern.</figcaption></figure>
+<figure><div class="ph"><img src="img/portfolio/af-states.webp" width="1735" height="1048" loading="lazy" alt="Four versions of the green bar: no delivery time, time reserved, order open to changes, and order locked"></div><figcaption class="note">The same bar, before and after checkout.</figcaption></figure>
+<div class="turn"><h3>In testing, people missed it</h3><div class="ba"><div><b>What happened</b><p>Early usability tests showed that customers could shop on Amazon without noticing Fresh was there.</p></div><div><b>What I did</b><p>I designed ways to show Fresh where people were already looking, in search results and on product pages. Several teams owned those pages, so I turned mocks around quickly to keep decisions moving.</p></div></div></div>
+<figure><div class="ph"><img src="img/portfolio/af-search.webp" width="2198" height="1569" loading="lazy" alt="Amazon search results for laundry detergent, with a Fresh banner and Fresh prices beside other options"></div><figcaption class="note">Fresh in Amazon’s search results, beside the other ways to buy.</figcaption></figure>
+<div class="turn"><h3>My best idea belonged to another team</h3><div class="ba"><div><b>What happened</b><p>I led design sessions on getting in and out of Fresh, and one idea stood out: a homepage made of cards. It would help every Amazon business, but Fresh had no bandwidth to build it, and my leadership asked me to pitch a different design.</p></div><div><b>What I did</b><p>Customers still needed it, and the core Amazon team was the right owner. I pitched it to them separately. They put a team on it, and cards are still a guiding idea for the homepage today.</p></div></div></div>
+<figure class="pair skew"><div><div class="ph"><img src="img/portfolio/af-card1.webp" width="409" height="715" loading="lazy" alt="Early wireframe of the Amazon mobile homepage with a Fresh card"></div><p><b>My early concept.</b> Fresh as a card on the homepage.</p></div><div><div class="ph"><img src="img/portfolio/af-cards.webp" width="810" height="428" loading="lazy" alt="Amazon’s homepage made of cards for clothing, books and home"></div><p><b>Amazon’s homepage later.</b> Built by the core team.</p></div></figure>
+</div></section>
+<section id="result"><p class="tag">Result</p><div><h2>We aimed to hold steady, and sign-ups tripled</h2>
+<p>When Fresh launched on Amazon.com in Los Angeles in May 2016, sign-ups were 200% higher than before.</p>
+<figure class="two"><div style="background:var(--gold)"><h3>What changed for customers</h3><ul><li>Fresh inside the Amazon they already used</li><li>Clear signs of which store they’re in</li><li>One path to joining, on any device</li></ul></div><div style="background:var(--sky)"><h3>What changed for the business</h3><ul><li>Three times the sign-up rate</li><li>A green bar and menu adopted as an Amazon pattern</li><li>A design that carried over to other countries</li></ul></div></figure>
+<figure><div class="ph"><img src="img/portfolio/af-uk.webp" width="2164" height="1468" loading="lazy" alt="UK sign-up page offering a 30-day Fresh trial, with prices in pounds"></div><figcaption class="note">The sign-up page, adapted for the UK.</figcaption></figure>
+</div></section>
+<section id="learned"><p class="tag">What I learned</p><div><h2>In a big company, approval is part of the design</h2>
+<p>A good design that needs several teams isn’t finished until they all agree. I learned to show up early, with something to look at, and to know what each team had to gain.</p>
+</div></section>
+</article>
+<section class="payoff" aria-labelledby="payoff"><div class="wrap"><h2 id="payoff">A grocery store inside Amazon</h2><p>The green bar tells you where you are. Your groceries get their own cart, and the rest is the Amazon you know.</p></div><div class="stage duo mid"><img src="img/portfolio/af-detail.webp" width="1440" height="1024" loading="lazy" alt="A product page inside the Fresh store on Amazon.com, with the green bar, an Add to Fresh Cart button and a separate Fresh cart"><img src="img/portfolio/af-loc.webp" width="311" height="553" loading="lazy" alt="Fresh in the Amazon app, showing a reserved delivery time and address"></div><p class="wrap cap">Amazon Fresh on Amazon.com, and the delivery panel on a phone.</p></section>
+</main>
+<section class="next"><div class="wrap in"><p>Next project: Seller fulfillment app, Amazon Fresh</p><a href="fresh_seller_fulfillment.html">Designed a seller packing app that Prime Now adopted too</a></div></section>
+<footer class="foot dark"><div class="wrap"><span>© 2026 Jason Engelbart</span><a href="https://www.linkedin.com/in/jasonengelbart/">Message me on LinkedIn</a></div></footer>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YYFV1M68LY"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-YYFV1M68LY')</script>
+</body></html>

@@ -1,0 +1,78 @@
+<!doctype html><html lang="en" class="blue circle"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nimbus, an AI workspace for hospital staff, by Jason Engelbart</title><meta name="description" content="Jason Engelbart led design of Nimbus, a Providence workspace where AI finds the answer in patient records and a person confirms it."><meta name="author" content="Jason Engelbart"><link rel="canonical" href="https://www.engelbartdesign.com/nimbus.html"><link rel="icon" href="favicon.ico"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta property="og:url" content="https://www.engelbartdesign.com/nimbus.html"><meta property="og:image" content="https://www.engelbartdesign.com/img/portfolio/share.png"><meta name="twitter:card" content="summary_large_image"><meta property="og:type" content="article"><meta property="og:title" content="Nimbus, an AI workspace for hospital staff, by Jason Engelbart"><meta property="og:description" content="Jason Engelbart led design of Nimbus, a Providence workspace where AI finds the answer in patient records and a person confirms it."><meta property="og:site_name" content="Jason Engelbart">
+<link rel="stylesheet" href="css/portfolio/base.css"><style>
+.open .in{padding-block:clamp(36px,6vw,88px) clamp(36px,5vw,64px)}
+
+.open .lead{font-size:clamp(21px,2.2vw,30px);line-height:1.35;max-width:32em;margin-top:26px}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:clamp(36px,5vw,64px)}
+.facts dt{color:var(--gold);font-weight:700}.facts dd{line-height:1.4}
+.body{display:grid;grid-template-columns:230px minmax(0,1fr);gap:0 clamp(32px,7vw,110px);padding-top:clamp(40px,6vw,88px)}
+.toc{position:sticky;top:32px;align-self:start;font-size:15px;line-height:1.35}
+.toc p{font-weight:800;margin-bottom:8px}.toc a{display:block;padding:7px 0;color:var(--muted);text-decoration:none}.toc a:hover{color:var(--ink);text-decoration:underline}
+article{font:19px/1.65 var(--serif)}
+article section{padding-bottom:clamp(52px,6vw,88px);scroll-margin-top:24px}
+article h2{font:800 clamp(30px,3.2vw,44px)/1.08 var(--sans);max-width:18em;margin-bottom:22px}
+article h3{font:800 22px/1.2 var(--sans);margin:34px 0 10px}
+article section>p,article section>ul{max-width:36em}article p+p{margin-top:1em}
+article ul.b{list-style:disc;padding-left:1.2em;margin-top:1em}ul.b li{margin-bottom:.4em}
+.big{font:700 clamp(25px,2.7vw,36px)/1.22 var(--sans);letter-spacing:-.015em;margin:36px 0!important;max-width:22em!important}
+figure{margin-top:36px;font-family:var(--sans)}figcaption{margin-top:12px;color:var(--muted);max-width:44em}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:4px}.vs>div{padding:clamp(20px,3vw,36px)}
+.vs h4,.k h4{margin:0 0 20px;font-size:20px;line-height:1.2}
+.say i{display:block;height:auto;padding:12px 14px;margin-bottom:10px;background:#fff;font-style:normal;font-size:15px;line-height:1.4;width:86%}.say i.me{background:var(--ink);color:#fff;margin-left:auto;width:60%}
+.row{display:grid;grid-template-columns:1fr auto;gap:12px;background:#fff;padding:13px 14px;margin-bottom:6px;font-size:16px;line-height:1.3}.row b+span{color:var(--muted);font-size:15px}
+.row.no{background:none;outline:2px dashed var(--ink);outline-offset:-2px}.row.no span{color:var(--ink)}
+.k{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.k>div{padding:24px;font-size:16px;line-height:1.5}.k h4{margin-bottom:10px;font-size:22px}
+.steps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;font-size:15px;line-height:1.35}.steps li{padding:16px 14px;min-height:150px;background:var(--gold-soft)}.steps li:nth-child(n+4){background:var(--gold)}.steps b{display:block;font-size:19px;margin-bottom:8px}
+.sys{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;font-size:15px;line-height:1.35}.sys div{padding:18px;background:var(--sky);position:relative}.sys b{display:block;font-size:18px;margin-bottom:6px}
+.sys div:not(.sp):not(:nth-child(4))::after{content:"";position:absolute;right:-28px;top:50%;width:28px;height:4px;margin-top:-2px;background:var(--ink)}
+.sp{grid-column:2/5;background:var(--gold-soft)!important}.sp::before{content:"";position:absolute;right:calc((100% - 56px)/6 - 2px);top:-28px;height:28px;width:4px;background:var(--ink)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:4px}.two>div{padding:clamp(22px,3vw,34px);font-size:17px;line-height:1.45}.two h3{margin:0 0 14px}.two li{padding:9px 0;border-top:1px solid #20260f40}
+.next{background:var(--sky)}.next .in{padding-block:clamp(44px,6vw,88px)}.next a{font-size:clamp(28px,4vw,52px);font-weight:800;letter-spacing:-.02em;line-height:1.08;display:inline-block;margin-top:8px}
+.foot .wrap{padding-block:28px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+@media(max-width:1000px){.body{grid-template-columns:minmax(0,1fr)}.toc{display:none}}
+@media(max-width:760px){.facts{grid-template-columns:1fr 1fr}.vs,.two,.k,.sys{grid-template-columns:minmax(0,1fr)}article{font-size:18px}
+.steps{grid-template-columns:1fr}.steps li{min-height:0}
+.sys{gap:22px}.sys div:not(.sp):not(:nth-child(4))::after{right:auto;left:28px;top:100%;margin:0;width:4px;height:22px}.sp{grid-column:auto}.sp::before{right:auto;left:28px;top:-22px;height:22px}}
+</style><link rel="stylesheet" href="css/portfolio/themes.css"><link rel="stylesheet" href="css/portfolio/star.css"></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><div class="left"><a class="back" href="index.html#nimbus"><span aria-hidden="true">←</span> All work</a><a class="name" href="index.html">Jason Engelbart</a></div><nav aria-label="Main"><a href="how-i-lead.html">Leadership</a><a href="index.html#contact">Contact</a></nav></div></header>
+<div class="dark open"><div class="wrap in pic wide"><div><p class="proj">Nimbus, Providence’s caregiver workbench</p>
+<h1>Led design of an AI workspace, from first concept to regional rollout</h1>
+<p class="role">Design manager, 2023–25. I designed the first concepts with a principal researcher. Then a designer on my team took the work forward, and I managed and helped shape it through launch.</p></div><div class="peek"><img src="img/portfolio/nb-gaps.webp" width="2160" height="1642" alt="Nimbus showing one patient’s overdue screening, with matching lab results and notes listed below"></div></div></div>
+<main id="main">
+<div class="glance"><dl class="wrap">
+<div><dt><a href="#situation">Situation</a></dt><dd>Hospital staff searched several systems to answer one question about one patient.</dd></div>
+<div><dt><a href="#task">Task</a></dt><dd>Show how one workspace, with help from AI, could bring it all together.</dd></div>
+<div><dt><a href="#action">Action</a></dt><dd>Designed the concept, warned leaders when the billing team wasn’t ready, then set the plan for the next project.</dd></div>
+<div><dt><a href="#result">Result</a></dt><dd>The pilot launched on schedule in July 2025, then moved into regional rollout.</dd></div>
+</dl></div>
+<article class="wrap">
+<section id="situation"><p class="tag">Situation</p><div><h2>The answer was in the records, but someone had to go and find it</h2>
+<p>Say a patient is listed as overdue for a cancer screening. They may have had the test already, at another clinic, with the result sitting in a scanned file. Until someone finds it, the record shows a gap in their care.</p>
+<p>Staff checked for these gaps by hand, one record at a time. Financial counselors had a similar problem. They moved between patient records, insurance checks and assistance programs all day.</p></div></section>
+<section id="task"><p class="tag">Task</p><div><h2>Design one workspace that many teams could use</h2>
+<p>Nimbus was a new product, so there was nothing to copy and no set process. I led the design vision, with three aims:</p>
+<ul class="b"><li>Put the right information in front of people when they need it.</li><li>Let AI do the searching, and leave the decision to a person.</li><li>Build it once, so the next team doesn’t start from zero.</li></ul></div></section>
+<section id="action"><p class="tag">Action</p><div><h2>A strong idea still needed the right team and the right time</h2>
+<div class="turn"><h3>Every answer lived in a different system</h3><div class="ba"><div><b>What happened</b><p>To help one patient pay for care, a financial counselor had to switch between several tools and piece the story together.</p></div><div><b>What I did</b><p>I worked with a principal researcher and designed the first concepts from the ground up. One list shows who needs help next. One page holds everything about that patient.</p></div></div></div>
+<figure class="wide shot"><div class="pan" tabindex="0" role="region" aria-label="Screen, scrolls sideways on small displays"><img src="img/portfolio/nb-queue.webp" width="2160" height="1536" loading="lazy" alt="Concept dashboard for a financial counselor, with a list of patients, the status of each application and the next task"></div><figcaption class="note"><b>My first concept.</b> The day’s work in one list, with the next step for each patient. Sample data. <span class="swipe">Swipe to see more.</span></figcaption></figure>
+<figure class="wide shot"><div class="pan" tabindex="0" role="region" aria-label="Screen, scrolls sideways on small displays"><img src="img/portfolio/nb-patient.webp" width="2160" height="1980" loading="lazy" alt="Concept patient page, with contact details, insurance, an application to review, documents and messages together"></div><figcaption class="note"><b>One page per patient.</b> Insurance, documents, messages and the application to review. Sample data. <span class="swipe">Swipe to see more.</span></figcaption></figure>
+<div class="turn"><h3>Leaders were excited, but the team wasn’t ready</h3><div class="ba"><div><b>What happened</b><p>Executives backed the financial counselor idea. But it would change how a large billing organization worked every day, and nobody had planned for that.</p></div><div><b>What I did</b><p>I told leadership the billing team wasn’t ready, even though the concept was mine. With project management, I laid out what would have to change first. The project was paused before we spent more on a tool people couldn’t adopt yet.</p></div></div></div>
+<div class="turn"><h3>The care gaps project had lost its way</h3><div class="ba"><div><b>What happened</b><p>Our next project was finding missed screenings and tests. But decisions were happening in one-on-one meetings, so the same topics came up two or three times. The goals and roadmap weren’t clear.</p></div><div><b>What I did</b><p>I brought everyone into one regular meeting. Then I ran a working session where we agreed on goals, how we’d measure them, what could go wrong, and a two-year plan.</p></div></div></div>
+<div class="turn"><h3>Nimbus needed a designer every day</h3><div class="ba"><div><b>What happened</b><p>I was also leading design for Grace and managing the design team. I couldn’t give Nimbus the daily attention it needed.</p></div><div><b>What I did</b><p>I handed my Nimbus designs to a designer on my team as a starting point, and they made it their own. I managed the work through each round, helped with ideas, and joined usability sessions during the pilot.</p></div></div></div>
+<figure class="wide shot"><div class="pan" tabindex="0" role="region" aria-label="Screen, scrolls sideways on small displays"><img src="img/portfolio/nb-gaps.webp" width="2160" height="1642" loading="lazy" alt="Nimbus Care Gaps: lab results and procedures for one patient, with AI-highlighted lines from scanned files and visit notes, each with a Submit button"></div><figcaption class="note"><b>Care gaps, designed by my team.</b> AI finds the line in a scanned file or a doctor’s note. A person checks it and submits. Sample data. <span class="swipe">Swipe to see more.</span></figcaption></figure>
+<div class="turn"><h3>Each new team could have meant starting over</h3><div class="ba"><div><b>What happened</b><p>Cancer care and medical equipment teams had their own needs, and could easily have ended up with separate tools.</p></div><div><b>What I did</b><p>I pushed for a design that could stretch. The same designer led both, with my direction, and built a shared design system so each new use starts from the same parts.</p></div></div></div>
+<figure class="wide shot"><div class="pan" tabindex="0" role="region" aria-label="Screen, scrolls sideways on small displays"><img src="img/portfolio/nb-dme.webp" width="2160" height="1500" loading="lazy" alt="Nimbus for medical equipment: an order for a blood glucose monitor, with a warning about missing guardian details and checks for insurance and order details"></div><figcaption class="note"><b>Same workspace, new job.</b> For medical equipment, Nimbus checks an order and flags what’s missing before it’s sent. Sample data. <span class="swipe">Swipe to see more.</span></figcaption></figure>
+</div></section>
+<section id="result"><p class="tag">Result</p><div><h2>It launched on schedule and kept growing</h2>
+<p>Product, engineering, research and design shared this result.</p><figure class="two"><div style="background:var(--gold)"><h3>What launched</h3><ul><li>Pilot live by its July 2025 date</li><li>Regional rollout from the fourth quarter of 2025</li><li>Early results tracked, as a baseline for what comes next</li></ul></div><div style="background:var(--sky)"><h3>What it set up</h3><ul><li>Designs for three uses: care gaps, cancer care and medical equipment</li><li>A shared design system</li><li>A two-year plan the team agreed on</li></ul></div></figure></div></section>
+<section id="learned"><p class="tag">What I learned</p><div><h2>People have to be ready for a good idea</h2>
+<p>The financial counselor concept had support from the top and a clear design. What it didn’t have was a team ready to change how it worked. I’d rather pause early than launch something nobody can use.</p></div></section>
+</article>
+<section class="payoff" aria-labelledby="payoff"><div class="wrap"><h2 id="payoff">The answer, already found</h2><p>Results, notes and scanned files in one place, ready for a person to check.</p></div><div class="stage solo"><img src="img/portfolio/nb-gaps.webp" width="2160" height="1642" loading="lazy" alt="Nimbus showing one patient’s overdue screening, with matching lab results and notes listed below"></div><p class="wrap cap">Nimbus Care Gaps, designed by my team. Sample data.</p></section>
+</main>
+<section class="next"><div class="wrap in"><p>Next project: Ship to Home, Hy-Vee</p><a href="ship-to-home.html">Turned three separate stores into one plan to ship nationwide</a></div></section>
+<footer class="foot dark"><div class="wrap"><span>© 2026 Jason Engelbart</span><a href="https://www.linkedin.com/in/jasonengelbart/">Message me on LinkedIn</a></div></footer>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YYFV1M68LY"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-YYFV1M68LY')</script>
+</body></html>

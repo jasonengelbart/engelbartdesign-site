@@ -1,0 +1,101 @@
+<!doctype html><html lang="en" class="blue circle"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Healthcare price estimates patients can trust, by Jason Engelbart</title><meta name="description" content="How Jason Engelbart designed a clear price estimate and early payment option for Providence patients, tested across insurance and billing situations."><meta name="author" content="Jason Engelbart"><link rel="canonical" href="https://www.engelbartdesign.com/price-estimate.html"><link rel="icon" href="favicon.ico"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta property="og:url" content="https://www.engelbartdesign.com/price-estimate.html"><meta property="og:image" content="https://www.engelbartdesign.com/img/portfolio/share.png"><meta name="twitter:card" content="summary_large_image"><meta property="og:type" content="article"><meta property="og:title" content="Healthcare price estimates patients can trust, by Jason Engelbart"><meta property="og:description" content="How Jason Engelbart designed a clear price estimate and early payment option for Providence patients, tested across insurance and billing situations."><meta property="og:site_name" content="Jason Engelbart">
+<link rel="stylesheet" href="css/portfolio/base.css"><style>
+.open .in{padding-block:clamp(36px,6vw,88px) clamp(36px,5vw,64px)}
+
+.open .lead{font-size:clamp(21px,2.2vw,30px);line-height:1.35;max-width:32em;margin-top:26px}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:clamp(36px,5vw,64px)}
+.facts dt{color:var(--gold);font-weight:700}.facts dd{line-height:1.4}
+.body{display:grid;grid-template-columns:230px minmax(0,1fr);gap:0 clamp(32px,7vw,110px);padding-top:clamp(40px,6vw,88px)}
+.toc{position:sticky;top:32px;align-self:start;font-size:15px;line-height:1.35}
+.toc p{font-weight:800;margin-bottom:8px}.toc a{display:block;padding:7px 0;color:var(--muted);text-decoration:none}.toc a:hover{color:var(--ink);text-decoration:underline}
+article{font:19px/1.65 var(--serif)}
+article section{padding-bottom:clamp(52px,6vw,88px);scroll-margin-top:24px}
+article h2{font:800 clamp(30px,3.2vw,44px)/1.08 var(--sans);max-width:18em;margin-bottom:22px}
+article h3{font:800 22px/1.2 var(--sans);margin:34px 0 10px}
+article section>p,article section>ul{max-width:36em}article p+p{margin-top:1em}
+article ul.b{list-style:disc;padding-left:1.2em;margin-top:1em}ul.b li{margin-bottom:.4em}
+.big{font:700 clamp(25px,2.7vw,36px)/1.22 var(--sans);letter-spacing:-.015em;margin:36px 0!important;max-width:22em!important}
+figure{margin-top:36px;font-family:var(--sans)}figcaption{margin-top:12px;color:var(--muted);max-width:44em}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:4px}.vs>div{padding:clamp(20px,3vw,36px)}
+.vs h4,.k h4{margin:0 0 20px;font-size:20px;line-height:1.2}
+.say i{display:block;height:auto;padding:12px 14px;margin-bottom:10px;background:#fff;font-style:normal;font-size:15px;line-height:1.4;width:86%}.say i.me{background:var(--ink);color:#fff;margin-left:auto;width:60%}
+.row{display:grid;grid-template-columns:1fr auto;gap:12px;background:#fff;padding:13px 14px;margin-bottom:6px;font-size:16px;line-height:1.3}.row b+span{color:var(--muted);font-size:15px}
+.row.no{background:none;outline:2px dashed var(--ink);outline-offset:-2px}.row.no span{color:var(--ink)}
+.k{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.k>div{padding:24px;font-size:16px;line-height:1.5}.k h4{margin-bottom:10px;font-size:22px}
+.steps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;font-size:15px;line-height:1.35}.steps li{padding:16px 14px;min-height:150px;background:var(--gold-soft)}.steps li:nth-child(n+4){background:var(--gold)}.steps b{display:block;font-size:19px;margin-bottom:8px}
+.sys{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;font-size:15px;line-height:1.35}.sys div{padding:18px;background:var(--sky);position:relative}.sys b{display:block;font-size:18px;margin-bottom:6px}
+.sys div:not(.sp):not(:nth-child(4))::after{content:"";position:absolute;right:-28px;top:50%;width:28px;height:4px;margin-top:-2px;background:var(--ink)}
+.sp{grid-column:2/5;background:var(--gold-soft)!important}.sp::before{content:"";position:absolute;right:calc((100% - 56px)/6 - 2px);top:-28px;height:28px;width:4px;background:var(--ink)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:4px}.two>div{padding:clamp(22px,3vw,34px);font-size:17px;line-height:1.45}.two h3{margin:0 0 14px}.two li{padding:9px 0;border-top:1px solid #20260f40}
+.next{background:var(--sky)}.next .in{padding-block:clamp(44px,6vw,88px)}.next a{font-size:clamp(28px,4vw,52px);font-weight:800;letter-spacing:-.02em;line-height:1.08;display:inline-block;margin-top:8px}
+.foot .wrap{padding-block:28px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+@media(max-width:1000px){.body{grid-template-columns:minmax(0,1fr)}.toc{display:none}}
+@media(max-width:760px){.facts{grid-template-columns:1fr 1fr}.vs,.two,.k,.sys{grid-template-columns:minmax(0,1fr)}article{font-size:18px}
+.steps{grid-template-columns:1fr}.steps li{min-height:0}
+.sys{gap:22px}.sys div:not(.sp):not(:nth-child(4))::after{right:auto;left:28px;top:100%;margin:0;width:4px;height:22px}.sp{grid-column:auto}.sp::before{right:auto;left:28px;top:-22px;height:22px}}
+</style><link rel="stylesheet" href="css/portfolio/themes.css"><link rel="stylesheet" href="css/portfolio/star.css"><link rel="stylesheet" href="css/portfolio/video.css"></head><body><a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><div class="left"><a class="back" href="index.html#estimate"><span aria-hidden="true">←</span> All work</a><a class="name" href="index.html">Jason Engelbart</a></div><nav aria-label="Main"><a href="how-i-lead.html">Leadership</a><a href="index.html#contact">Contact</a></nav></div></header>
+<div class="dark open">
+<div class="wrap in pic phone"><div><p class="proj">Price estimate and pre-pay, Providence App</p>
+<h1>Designed a straight answer to “What will this cost me?”</h1>
+<p class="role">The Providence app already existed. I designed this entire feature within it, and a development team built it. 2025 to early 2026.</p></div><div class="peek"><img src="img/portfolio/end-e1.webp" width="750" height="1200" alt="The estimate screen, showing $105.23"></div></div></div>
+<main id="main">
+<div class="glance"><dl class="wrap">
+<div><dt><a href="#situation">Situation</a></dt><dd>Even with insurance, patients struggle to know what their care will cost.</dd></div>
+<div><dt><a href="#task">Task</a></dt><dd>Give patients a price they trust, so more of them choose to pay before care.</dd></div>
+<div><dt><a href="#action">Action</a></dt><dd>Showed how each price was worked out, then offered up to 10% off for paying early.</dd></div>
+<div><dt><a href="#result">Result</a></dt><dd>Built and tested. It didn’t launch, because Providence moved toward MyChart.</dd></div>
+</dl></div>
+<article class="wrap">
+<section id="situation"><p class="tag">Situation</p><div><h2>Patients knew the date of their procedure, but not the cost</h2>
+<p>What someone owes depends on their deductible, their coinsurance, their coverage and how the hospital bills. That’s hard to work out, even for people with good insurance.</p>
+<p>Providence could already produce estimates, but research showed few patients knew about them. It also had its own reason to act: collecting payment after care is harder than before it. But people have little reason to pay early for a price they don’t trust.</p></div></section>
+
+<section id="task"><p class="tag">Task</p><div><h2>Build enough confidence in the price that people choose to pay early</h2>
+<p>The business wanted to collect more before care. Patients needed to trust the price first, and then a reason to act: eligible patients could save up to 10% by paying ahead. I set four rules to keep those two goals in balance:</p>
+<ul class="b"><li>Use familiar words, not billing terms.</li><li>Say plainly that an estimate isn’t the final bill.</li><li>Make the next step obvious.</li><li>Never suggest that care depends on paying first.</li></ul></div></section>
+
+<section id="action"><p class="tag">Action</p><div><h2>Showing a price was the easy part</h2>
+<div class="turn"><h3>Patients weren’t finding their estimates</h3><div class="ba"><div><b>The problem</b><p>An estimate only helps if people know it’s there. Patients shouldn’t have to dig through menus to find out.</p></div><div><b>What I did</b><p>I designed two ways in: a notification when an estimate was ready, and a card in the app alongside upcoming care.</p></div></div></div>
+<div class="turn"><h3>One number raised more questions</h3><div class="ba"><div><b>The problem</b><p>A single dollar amount doesn’t explain itself. But showing everything in the billing system would bury the answer.</p></div><div><b>What I did</b><p>I led with the amount the patient would likely owe. Deductibles, coinsurance and coverage were explained one tap away, for anyone who wanted them.</p></div></div></div>
+<figure><div class="pair phones"><div><div class="ph"><img src="img/portfolio/pe-before.webp" width="750" height="708" loading="lazy" alt="Earlier estimate screen. Estimated costs of $27,790.91, then a separate card with costs after insurance of $4,152.00."></div><p><b>Before.</b> Two totals in separate cards. Patients had to work out what insurance paid.</p></div><div><div class="ph"><img src="img/portfolio/pe-after.webp" width="750" height="708" loading="lazy" alt="Later estimate screen. Estimated costs of $27,790.00, with insurance coverage of minus $23,639.00 directly below in the same card."></div><p><b>After.</b> One list. Insurance coverage is subtracted from the cost, right where people expect it.</p></div></div></figure>
+<figure><div class="pair phones"><div><div class="ph"><img src="img/portfolio/pe-costs.webp" width="750" height="1506" loading="lazy" alt="Estimated costs detail. Hospital fees and physician fees, each explained in a sentence, with a total."></div><p><b>One tap: what the cost includes.</b> Hospital and physician fees, and what each one covers.</p></div><div><div class="ph"><img src="img/portfolio/pe-plan.webp" width="750" height="1506" loading="lazy" alt="A sheet titled Insurance plan details, open over the dimmed estimate screen. Deductible remaining, coinsurance and out-of-pocket maximum remaining, each with a short definition."></div><p><b>One tap: how the plan works.</b> Tapping insurance coverage opens a sheet over the estimate. Each term comes with a definition and the patient’s own numbers.</p></div></div></figure>
+<div class="turn"><h3>Paying early needed a reason, not pressure</h3><div class="ba"><div><b>The problem</b><p>Eligible patients could save up to 10% by paying ahead. But a discount means little if you don’t trust the price, and some patients couldn’t afford to pay early.</p></div><div><b>What I did</b><p>I put the price, the savings and the math behind them within a tap of each other. Paying later and applying for financial help stayed on the same screen, so paying early was a choice.</p></div></div></div>
+<figure><div class="pair phones"><div><div class="ph"><img src="img/portfolio/pe-offer.webp" width="726" height="1080" loading="lazy" alt="Estimate screen titled Pay now, save up to 10%. $433.16, with $481.29 crossed out, and buttons for estimate details and prepay now. Pay later and Apply for financial assistance are below."></div><p><b>The offer.</b> $433.16 today instead of $481.29, with paying later and financial help right below.</p></div><div><div class="ph"><img src="img/portfolio/pe-saving.webp" width="726" height="1080" loading="lazy" alt="Prepay discount detail. $481.29 after insurance, times 10%, equals $48.13 off."></div><p><b>The math.</b> One tap shows exactly how the 10% was worked out.</p></div></div><p class="note" style="margin-top:14px">From an early prototype.</p></figure>
+<figure><div class="k"><div style="background:var(--sky)"><h4>Review it</h4>See the estimate and how it was worked out.</div><div style="background:var(--sky)"><h4>Pay early</h4>Save up to 10%, if eligible, and see the amount due today.</div><div style="background:var(--gold)"><h4>Get help</h4>Find out about financial assistance.</div></div></figure>
+<div class="turn"><h3>The estimate wasn’t always ready</h3><div class="ba"><div><b>The problem</b><p>Some estimates took about two days to arrive. Different insurance and billing combinations changed what we could show, and those cases slowed the schedule.</p></div><div><b>What I did</b><p>I worked through what patients should see when an estimate was late, incomplete or missing, so the design didn’t depend on perfect data.</p></div></div></div>
+<div class="turn"><h3>Payment happened in a different system</h3><div class="ba"><div><b>The problem</b><p>Payment ran through Epic, outside our control. The app couldn’t take patients straight to the exact payment they had just reviewed.</p></div><div><b>What I did</b><p>I worked out which steps belonged in the app, where patients had to move to Epic, and how to keep the path clear between them.</p></div></div></div>
+</div></section>
+
+<section id="testing"><p class="tag">Testing</p><div><h2>Testing found where patients could lose trust, and we fixed it</h2>
+<p>In December 2025, I helped organize acceptance testing across different billing and insurance situations. It caught problems that design reviews hadn’t, and every one of them was resolved.</p>
+<div class="turn"><h3>The crossed-out price was confusing</h3><div class="ba"><div><b>What we found</b><p>It wasn’t clear if the crossed-out amount was the original estimate, a discount or an insurance adjustment.</p></div><div><b>Why it mattered</b><p>A patient could misread what they were expected to pay. A discount only helps if people understand it.</p></div></div></div>
+<div class="turn"><h3>The two systems didn’t always agree</h3><div class="ba"><div><b>What we found</b><p>Amounts and details in the app could differ from what appeared on the Epic payment screens.</p></div><div><b>Why it mattered</b><p>Patients don’t see two systems. They see one Providence, and it needs to give them one answer.</p></div></div></div>
+<div class="turn"><h3>The card didn’t always appear</h3><div class="ba"><div><b>What we found</b><p>The card that led to the estimate sometimes failed to show, or couldn’t be dismissed.</p></div><div><b>Why it mattered</b><p>It was one of only two ways in. If it failed, patients could miss the estimate altogether.</p></div></div></div>
+<div class="turn"><h3>Financial help needed clearer directions</h3><div class="ba"><div><b>What we found</b><p>Offering a link to financial assistance wasn’t enough. Patients also needed to know what help was available and what would happen next.</p></div><div><b>Why it mattered</b><p>The patients who needed that link most were the ones it could leave guessing.</p></div></div></div>
+</div></section>
+
+<section id="result"><p class="tag">Result</p><div><h2>Built and tested, but not launched</h2>
+<p>The development team built it and it reached acceptance testing. Then Providence shifted from its own app toward MyChart, and the feature didn’t launch.</p>
+<p>The design and requirements were complete, and there was interest in considering them for MyChart. Patients never used it, so I don’t claim any results for them or for the business.</p>
+<figure class="two"><div style="background:var(--gold)"><h3>What the work left behind</h3><ul><li>A complete path from finding an estimate to paying</li><li>Requirements that cover the difficult billing cases</li><li>A tested feature, with the problems we found resolved</li></ul></div><div style="background:var(--sky)"><h3>What we never got to measure</h3><ul><li>Whether more patients find their estimate</li><li>Whether they understand it</li><li>Whether more choose to pay early</li></ul></div></figure></div></section>
+
+<section id="learned"><p class="tag">What I learned</p><div><h2>A clean screen can still confuse people</h2>
+<p>With money and health, looking clear isn’t enough. People have to come away with the right number and believe it.</p>
+<p>Data delays, billing rules and payment links weren’t details to sort out later. They decided what we could promise patients.</p></div></section>
+</article>
+<section class="payoff" aria-labelledby="payoff"><div class="wrap"><h2 id="payoff">What you’ll owe, why, and when to pay</h2><p>The answer comes first. The explanation is one tap away. Paying early is a choice.</p></div>
+<div class="stage trio film"><img src="img/portfolio/end-e1.webp" width="750" height="1200" loading="lazy" alt="Estimate screen. $105.23 with financial assistance applied, with options to prepay now or pay later."><div class="vid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/portfolio/pe-poster.webp"><img id="walk" loading="lazy" src="video/walk-full.webp" width="742" height="1416" alt="Walkthrough of the prototype. A notification says the estimate is ready. It opens to $105.23, shows how that was worked out, and ends at payment."></picture></div><img src="img/portfolio/end-e3.webp" width="750" height="1200" loading="lazy" alt="Financial assistance detail, showing how the $513.77 reduction was worked out."></div><div class="wrap cap"><p>The prototype, from the first notification to payment, for a patient paying without insurance. Built and tested, not launched.</p><button type="button" class="vb" id="walkbtn" hidden></button></div></section>
+<script>
+/* Pause and play for the walkthrough. It moves without this script; the script only adds the button. */
+(function(){var i=document.getElementById('walk'),b=document.getElementById('walkbtn'),s=i.parentNode.querySelector('source'),move=i.getAttribute('src'),still='img/portfolio/pe-poster.webp',on=!matchMedia('(prefers-reduced-motion: reduce)').matches;
+function show(){if(s){s.remove();s=null}i.src=on?move:still;label()}
+function label(){b.classList.toggle('playing',on);b.setAttribute('aria-label',on?'Pause the walkthrough':'Play the walkthrough')}
+b.hidden=false;label();b.addEventListener('click',function(){on=!on;show()})})();
+</script>
+</main>
+<section class="next"><div class="wrap in"><p>Next project: Grace, Providence</p><a href="grace.html">Led an AI assistant that frees clinicians from routine messages</a></div></section>
+<footer class="foot dark"><div class="wrap"><span>© 2026 Jason Engelbart</span><a href="https://www.linkedin.com/in/jasonengelbart/">Message me on LinkedIn</a></div></footer>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YYFV1M68LY"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-YYFV1M68LY')</script>
+</body></html>

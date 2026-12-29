@@ -1,0 +1,12 @@
+/* Round 6: solid cobalt, headline first, portrait small and secondary */
+body{position:relative}.hero,.open{background:var(--hero)!important}
+.hero .in{display:block;min-height:0;position:relative;max-width:calc(var(--max) + 2*var(--gut));margin-inline:auto;padding:clamp(28px,4.5vw,64px) var(--gut) clamp(44px,5.5vw,80px)}
+.hero h1{font-size:clamp(42px,6.3vw,90px);max-width:10.8em;line-height:.98}
+.hero p{margin:clamp(24px,3vw,40px) 0 28px;max-width:35em}
+.circle .hero .intro{display:flex;gap:clamp(18px,2vw,28px);align-items:center;margin:clamp(26px,3vw,42px) 0 30px}
+.circle .hero .intro p{margin:0}
+.circle .hero .pic{flex:none;width:clamp(84px,8.4vw,120px);aspect-ratio:1;border-radius:50%;overflow:hidden;background:#b9c7ff}
+.circle .hero .pic img{width:110%;max-width:none;height:auto;margin:1% 0 0 -5%}
+@media(max-width:1000px){.hero h1{max-width:none}}
+@media(max-width:560px){.circle .hero .intro{display:block}.circle .hero .pic{margin-bottom:18px}}
+.hero h1{max-width:12.5em;text-wrap:balance}

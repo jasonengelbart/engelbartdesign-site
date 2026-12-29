@@ -1,0 +1,75 @@
+<!doctype html><html lang="en" class="blue circle"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Providence MyChart app and landing page, by Jason Engelbart</title><meta name="description" content="How Jason Engelbart made the case to keep a Providence app, then designed its personalized landing page on top of MyChart."><meta name="author" content="Jason Engelbart"><link rel="canonical" href="https://www.engelbartdesign.com/mychart-app.html"><link rel="icon" href="favicon.ico"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta property="og:url" content="https://www.engelbartdesign.com/mychart-app.html"><meta property="og:image" content="https://www.engelbartdesign.com/img/portfolio/share.png"><meta name="twitter:card" content="summary_large_image"><meta property="og:type" content="article"><meta property="og:title" content="Providence MyChart app and landing page, by Jason Engelbart"><meta property="og:description" content="How Jason Engelbart made the case to keep a Providence app, then designed its personalized landing page on top of MyChart."><meta property="og:site_name" content="Jason Engelbart">
+<link rel="stylesheet" href="css/portfolio/base.css"><style>
+.open .in{padding-block:clamp(36px,6vw,88px) clamp(36px,5vw,64px)}
+
+.open .lead{font-size:clamp(21px,2.2vw,30px);line-height:1.35;max-width:32em;margin-top:26px}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:clamp(36px,5vw,64px)}
+.facts dt{color:var(--gold);font-weight:700}.facts dd{line-height:1.4}
+.body{display:grid;grid-template-columns:230px minmax(0,1fr);gap:0 clamp(32px,7vw,110px);padding-top:clamp(40px,6vw,88px)}
+.toc{position:sticky;top:32px;align-self:start;font-size:15px;line-height:1.35}
+.toc p{font-weight:800;margin-bottom:8px}.toc a{display:block;padding:7px 0;color:var(--muted);text-decoration:none}.toc a:hover{color:var(--ink);text-decoration:underline}
+article{font:19px/1.65 var(--serif)}
+article section{padding-bottom:clamp(52px,6vw,88px);scroll-margin-top:24px}
+article h2{font:800 clamp(30px,3.2vw,44px)/1.08 var(--sans);max-width:18em;margin-bottom:22px}
+article h3{font:800 22px/1.2 var(--sans);margin:34px 0 10px}
+article section>p,article section>ul{max-width:36em}article p+p{margin-top:1em}
+article ul.b{list-style:disc;padding-left:1.2em;margin-top:1em}ul.b li{margin-bottom:.4em}
+.big{font:700 clamp(25px,2.7vw,36px)/1.22 var(--sans);letter-spacing:-.015em;margin:36px 0!important;max-width:22em!important}
+figure{margin-top:36px;font-family:var(--sans)}figcaption{margin-top:12px;color:var(--muted);max-width:44em}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:4px}.vs>div{padding:clamp(20px,3vw,36px)}
+.vs h4,.k h4{margin:0 0 20px;font-size:20px;line-height:1.2}
+.say i{display:block;height:auto;padding:12px 14px;margin-bottom:10px;background:#fff;font-style:normal;font-size:15px;line-height:1.4;width:86%}.say i.me{background:var(--ink);color:#fff;margin-left:auto;width:60%}
+.row{display:grid;grid-template-columns:1fr auto;gap:12px;background:#fff;padding:13px 14px;margin-bottom:6px;font-size:16px;line-height:1.3}.row b+span{color:var(--muted);font-size:15px}
+.row.no{background:none;outline:2px dashed var(--ink);outline-offset:-2px}.row.no span{color:var(--ink)}
+.k{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.k>div{padding:24px;font-size:16px;line-height:1.5}.k h4{margin-bottom:10px;font-size:22px}
+.steps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;font-size:15px;line-height:1.35}.steps li{padding:16px 14px;min-height:150px;background:var(--gold-soft)}.steps li:nth-child(n+4){background:var(--gold)}.steps b{display:block;font-size:19px;margin-bottom:8px}
+.sys{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;font-size:15px;line-height:1.35}.sys div{padding:18px;background:var(--sky);position:relative}.sys b{display:block;font-size:18px;margin-bottom:6px}
+.sys div:not(.sp):not(:nth-child(4))::after{content:"";position:absolute;right:-28px;top:50%;width:28px;height:4px;margin-top:-2px;background:var(--ink)}
+.sp{grid-column:2/5;background:var(--gold-soft)!important}.sp::before{content:"";position:absolute;right:calc((100% - 56px)/6 - 2px);top:-28px;height:28px;width:4px;background:var(--ink)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:4px}.two>div{padding:clamp(22px,3vw,34px);font-size:17px;line-height:1.45}.two h3{margin:0 0 14px}.two li{padding:9px 0;border-top:1px solid #20260f40}
+.next{background:var(--sky)}.next .in{padding-block:clamp(44px,6vw,88px)}.next a{font-size:clamp(28px,4vw,52px);font-weight:800;letter-spacing:-.02em;line-height:1.08;display:inline-block;margin-top:8px}
+.foot .wrap{padding-block:28px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+@media(max-width:1000px){.body{grid-template-columns:minmax(0,1fr)}.toc{display:none}}
+@media(max-width:760px){.facts{grid-template-columns:1fr 1fr}.vs,.two,.k,.sys{grid-template-columns:minmax(0,1fr)}article{font-size:18px}
+.steps{grid-template-columns:1fr}.steps li{min-height:0}
+.sys{gap:22px}.sys div:not(.sp):not(:nth-child(4))::after{right:auto;left:28px;top:100%;margin:0;width:4px;height:22px}.sp{grid-column:auto}.sp::before{right:auto;left:28px;top:-22px;height:22px}}
+</style><link rel="stylesheet" href="css/portfolio/themes.css"><link rel="stylesheet" href="css/portfolio/star.css"></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><div class="left"><a class="back" href="index.html#mychart"><span aria-hidden="true">←</span> All work</a><a class="name" href="index.html">Jason Engelbart</a></div><nav aria-label="Main"><a href="how-i-lead.html">Leadership</a><a href="index.html#contact">Contact</a></nav></div></header>
+<div class="dark open"><div class="wrap in pic phone"><div><p class="proj">Providence MyChart app</p>
+<h1>Made the case to keep a Providence app, then designed its front door</h1>
+<p class="role">Principal product design manager, 2025–26. I made the case for a Providence app and designed the personalized landing page. MyChart itself is built by Epic.</p></div><div class="peek"><img src="img/portfolio/mc-land.webp" width="750" height="1760" alt="The Providence app’s landing page, with a virtual visit, a MyChart login and same-day care near you"></div></div></div>
+<main id="main">
+<div class="glance"><dl class="wrap">
+<div><dt><a href="#situation">Situation</a></dt><dd>Providence was deciding whether it still needed an app of its own.</dd></div>
+<div><dt><a href="#task">Task</a></dt><dd>Show what patients and Providence would lose without one.</dd></div>
+<div><dt><a href="#action">Action</a></dt><dd>Compared the options, made the case, then designed the landing page for the app Providence chose.</dd></div>
+<div><dt><a href="#result">Result</a></dt><dd>Patients still have a Providence app, and it’s live. The personalized landing page is coming soon.</dd></div>
+</dl></div>
+<article class="wrap">
+<section id="situation"><p class="tag">Situation</p><div><h2>Two apps did similar things, and one might go</h2>
+<p>Providence had its own app. Patients could also use MyChart, the patient portal made by Epic, which many health systems share. Running both cost money and could confuse people.</p>
+<p>So the question was fair: did Providence need its own app at all?</p></div></section>
+<section id="task"><p class="tag">Task</p><div><h2>Make sure the decision counted what patients would lose</h2>
+<p>There were three ways it could go. I wanted to keep our own app, and I most wanted to avoid having none.</p>
+<figure><div class="k"><div style="background:var(--gold)"><h4 aria-level="3">Keep our app</h4>Full control over what we offer patients, and the most to maintain.</div><div style="background:var(--gold)"><h4 aria-level="3">Brand MyChart</h4>A Providence app built on Epic’s, with less that we could change.</div><div style="background:var(--sky)"><h4 aria-level="3">Have no app</h4>Send patients to the general MyChart app, alongside every other health system.</div></div><figcaption class="note">The three options. I argued against the last one.</figcaption></figure></div></section>
+<section id="action"><p class="tag">Action</p><div><h2>I argued for the app, then made the most of the answer</h2>
+<div class="turn"><h3>On paper, the two apps looked the same</h3><div class="ba"><div><b>What happened</b><p>If both apps book visits and show test results, closing one looks like an easy saving.</p></div><div><b>What I did</b><p>I put them side by side and showed what only ours did, such as booking outside labs and finding financial help. I worked with product and analytics to estimate what Providence would lose, and set out where the app could go next.</p></div></div></div>
+<figure class="pair phones even"><div><div class="ph"><img src="img/portfolio/mc-old1.webp" width="750" height="1624" loading="lazy" alt="Design for the original Providence app: the next appointments with your doctor, and a card to check for financial assistance"></div><p><b>Where it could go: financial help.</b> Offered on the home screen, before anyone asks. Design mockup.</p></div><div><div class="ph"><img src="img/portfolio/mc-old2.webp" width="750" height="1644" loading="lazy" alt="Design for the original Providence app: a reminder to complete Labcorp tests, above clinics and virtual visits"></div><p><b>Where it could go: outside labs.</b> A reminder to finish tests your provider ordered. Design mockup.</p></div></figure>
+<div class="turn"><h3>We didn’t get my first choice</h3><div class="ba"><div><b>What happened</b><p>In early 2026, Providence chose to replace its app with its own version of MyChart. That also ended my <a href="price-estimate.html">price estimate</a> project before it launched.</p></div><div><b>What I did</b><p>Patients would still have an app from Providence, which was what mattered most. I moved on to making it a good one, starting with what we could still shape.</p></div></div></div>
+<figure class="pair phones even"><div><div class="ph"><img src="img/portfolio/mc-login.webp" width="616" height="1415" loading="lazy" alt="MyChart sign-in screen with the Providence logo and colors"></div><p><b>Sign-in.</b> Epic’s screen, in Providence’s brand.</p></div><div><div class="ph"><img src="img/portfolio/mc-in.webp" width="616" height="1170" loading="lazy" alt="MyChart home after sign-in, in Providence blue, with six shortcuts"></div><p><b>After sign-in.</b> Epic’s layout, with Providence’s colors and logo.</p></div></figure>
+<div class="turn"><h3>Not everyone who needs care has an account</h3><div class="ba"><div><b>What happened</b><p>Opening on a sign-in screen is no use to someone who needs to be seen today and has never signed up.</p></div><div><b>What I did</b><p>I designed a personalized landing page to come first. It shows care near you: how long the virtual visit wait is, which clinics can see you today, and doctors to choose from. MyChart is one tap away.</p></div></div></div>
+<figure class="pair phones even"><div><div class="ph"><img src="img/portfolio/mc-land.webp" width="750" height="1760" loading="lazy" alt="Top of the landing page: start a virtual visit, log in to MyChart, or see same-day care near you"></div><p><b>Care comes first.</b> Start a virtual visit or log in to MyChart.</p></div><div><div class="ph"><img src="img/portfolio/mc-land2.webp" width="750" height="1760" loading="lazy" alt="Further down the landing page: same-day clinics near you, then doctors near you"></div><p><b>Then, what’s nearby.</b> Same-day clinics and doctors.</p></div></figure>
+</div></section>
+<section id="result"><p class="tag">Result</p><div><h2>Patients still have an app that’s ours</h2>
+<p>The Providence MyChart app is live, and it’s the one Providence recommends to its patients. The personalized landing page shown here hasn’t launched yet, but is expected soon.</p></div></section>
+<section id="learned"><p class="tag">What I learned</p><div><h2>Know which part is worth fighting for</h2>
+<p>I would have kept our own app. But the part that mattered most was that patients could still open something from Providence and get care. Being clear on that made it easier to get behind the decision.</p></div></section>
+</article>
+<section class="payoff" aria-labelledby="payoff"><div class="wrap"><h2 id="payoff">Providence from the first tap</h2><p>Find care nearby, sign in, or pick up where you left off, all in one app.</p></div><div class="stage trio"><img src="img/portfolio/mc-login.webp" width="616" height="1415" loading="lazy" alt="Sign-in screen with Providence’s logo"><img src="img/portfolio/mc-land.webp" width="750" height="1760" loading="lazy" alt="Home screen before sign-in"><img src="img/portfolio/mc-in.webp" width="616" height="1170" loading="lazy" alt="Home screen after sign-in"></div><p class="wrap cap">Sign-in, the personalized landing page (coming soon), and the view after signing in. Sample data shown.</p></section>
+</main>
+<section class="next"><div class="wrap in"><p>Next project: Nimbus, Providence</p><a href="nimbus.html">Led design of an AI workspace, from first concept to regional rollout</a></div></section>
+<footer class="foot dark"><div class="wrap"><span>© 2026 Jason Engelbart</span><a href="https://www.linkedin.com/in/jasonengelbart/">Message me on LinkedIn</a></div></footer>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YYFV1M68LY"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-YYFV1M68LY')</script>
+</body></html>
